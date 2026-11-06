@@ -1,0 +1,1707 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Basel SBB – Olten · ZWL</title>
+<style>
+:root{color-scheme:dark;--bg:#0b111a;--panel:#101a27;--line:#26374b;--ink:#e9f0f9;--muted:#a4b5c9;--east:#ffb867;--west:#70dbef}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px system-ui,sans-serif}
+main{max-width:1600px;margin:auto;padding:28px clamp(14px,3vw,44px)}header{display:flex;justify-content:space-between;gap:20px;align-items:end;flex-wrap:wrap;margin-bottom:22px}
+.eyebrow{color:var(--west);font:700 12px ui-monospace,monospace;letter-spacing:.16em}
+h1{font-size:clamp(29px,4vw,48px);line-height:1.1;margin:9px 0}p{margin:0;color:var(--muted)}
+.badge{border:1px solid #785932;background:#2b231b;color:var(--east);border-radius:6px;padding:7px 11px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.bar{display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:12px 15px;border-bottom:1px solid var(--line)}
+.controls{display:flex;gap:6px;flex-wrap:wrap}button{background:#152232;color:var(--muted);border:1px solid #33465d;border-radius:6px;padding:7px 11px;cursor:pointer;font:inherit}button[aria-pressed=true]{color:var(--ink);background:#263b52;border-color:#627c98}
+.east{color:var(--east)}.west{color:var(--west)}.count{color:var(--muted);font:12px ui-monospace,monospace}
+.scroll{overflow-x:auto}svg{display:block;width:100%;min-width:1060px;background:#0d1621}svg text{font:12px ui-monospace,monospace;fill:var(--muted)}svg .station{fill:var(--ink);font-weight:700}
+.train{outline:none;cursor:pointer;transition:opacity .12s}.train.dim{opacity:.16}.train .path{stroke-width:1.45;opacity:.8}.train.active .path{stroke-width:2.9;opacity:1}.train text{fill:currentColor;font-size:10px;paint-order:stroke;stroke:#0d1621;stroke-width:3px;pointer-events:none}
+.train .stop{opacity:0}.train.active .stop{opacity:1}.train[hidden]{display:none}
+.details{min-height:79px;padding:13px 16px;border-top:1px solid var(--line);line-height:1.5}.details strong{display:block}.details p{margin-top:2px}
+footer{padding:12px 0;color:var(--muted);font-size:12px;line-height:1.55}
+</style>
+</head>
+<body>
+<main>
+<header><div><div class="eyebrow">ZEIT-WEG-LINIENBILD · LINIE 500</div><h1>Basel SBB – Olten</h1><p id="subtitle">05.11.2026 · 08:00–09:00 Uhr · 39.29 km</p></div><span class="badge">Sollfahrplan · Prototyp</span></header>
+<section class="panel" aria-label="Interaktives Zeit-Weg-Linienbild">
+<div class="bar"><div class="controls" aria-label="Fahrtrichtung">
+<button type="button" data-dir="all" aria-pressed="true">Beide Richtungen</button>
+<button type="button" data-dir="east" aria-pressed="false"><span class="east">↘</span> Richtung Olten</button>
+<button type="button" data-dir="west" aria-pressed="false"><span class="west">↙</span> Richtung Basel</button>
+</div><span id="count" class="count">31 ZUGLINIEN · 23 BETRIEBSPUNKTE</span></div>
+<div class="scroll"><svg id="chart" viewBox="0 0 1320 685" aria-label="Streckenentfernung horizontal, Uhrzeit vertikal"><defs><clipPath id="plot"><rect x="70" y="120" width="1188" height="526"></rect></clipPath></defs><rect x="78" y="120" width="1172" height="526" fill="#111d2b"></rect><text x="14" y="23">DISTANZ</text><line x1="78" x2="1250" y1="120" y2="120" stroke="#3c5168"></line><text x="66" y="124" text-anchor="end">08:00</text><line x1="78" x2="1250" y1="163.83333333333331" y2="163.83333333333331" stroke="#25364a"></line><line x1="78" x2="1250" y1="207.66666666666666" y2="207.66666666666666" stroke="#3c5168"></line><text x="66" y="211.66666666666666" text-anchor="end">08:10</text><line x1="78" x2="1250" y1="251.5" y2="251.5" stroke="#25364a"></line><line x1="78" x2="1250" y1="295.3333333333333" y2="295.3333333333333" stroke="#3c5168"></line><text x="66" y="299.3333333333333" text-anchor="end">08:20</text><line x1="78" x2="1250" y1="339.1666666666667" y2="339.1666666666667" stroke="#25364a"></line><line x1="78" x2="1250" y1="383" y2="383" stroke="#3c5168"></line><text x="66" y="387" text-anchor="end">08:30</text><line x1="78" x2="1250" y1="426.83333333333337" y2="426.83333333333337" stroke="#25364a"></line><line x1="78" x2="1250" y1="470.66666666666663" y2="470.66666666666663" stroke="#3c5168"></line><text x="66" y="474.66666666666663" text-anchor="end">08:40</text><line x1="78" x2="1250" y1="514.5" y2="514.5" stroke="#25364a"></line><line x1="78" x2="1250" y1="558.3333333333334" y2="558.3333333333334" stroke="#3c5168"></line><text x="66" y="562.3333333333334" text-anchor="end">08:50</text><line x1="78" x2="1250" y1="602.1666666666666" y2="602.1666666666666" stroke="#25364a"></line><line x1="78" x2="1250" y1="646" y2="646" stroke="#3c5168"></line><text x="66" y="650" text-anchor="end">09:00</text><line x1="78" x2="78" y1="104" y2="646" stroke="#385069" stroke-dasharray="none"></line><circle cx="78" cy="105" r="3.4" fill="#b6d4ef"><title>Basel SBB · km 0</title></circle><text class="station" x="78" y="94" transform="rotate(-49 78 94)">Basel SBB</text><line x1="93.83864399877838" x2="93.83864399877838" y1="104" y2="646" stroke="#24364a" stroke-dasharray="3 5"></line><circle cx="93.83864399877838" cy="105" r="2.5" fill="#7289a2"><title>8515387 · km 0.531</title></circle><line x1="111.88455665275373" x2="111.88455665275373" y1="104" y2="646" stroke="#24364a" stroke-dasharray="3 5"></line><circle cx="111.88455665275373" cy="105" r="2.5" fill="#7289a2"><title>8515386 · km 1.13641</title></circle><line x1="123.27883538633819" x2="123.27883538633819" y1="104" y2="646" stroke="#24364a" stroke-dasharray="3 5"></line><circle cx="123.27883538633819" cy="105" r="2.5" fill="#7289a2"><title>8515400 · km 1.518</title></circle><line x1="222.33747327700297" x2="222.33747327700297" y1="104" y2="646" stroke="#385069" stroke-dasharray="none"></line><circle cx="222.33747327700297" cy="105" r="3.4" fill="#b6d4ef"><title>Muttenz · km 4.83872</title></circle><text class="station" x="222.33747327700297" y="94" transform="rotate(-49 222.33747327700297 94)">Muttenz</text><line x1="244.61895551257254" x2="244.61895551257254" y1="104" y2="646" stroke="#24364a" stroke-dasharray="3 5"></line><circle cx="244.61895551257254" cy="105" r="2.5" fill="#7289a2"><title>8515984 · km 5.58634</title></circle><line x1="282.64959788252065" x2="282.64959788252065" y1="104" y2="646" stroke="#24364a" stroke-dasharray="3 5"></line><circle cx="282.64959788252065" cy="105" r="2.5" fill="#7289a2"><title>8515422 · km 6.86115</title></circle><line x1="300.21826325969664" x2="300.21826325969664" y1="104" y2="646" stroke="#24364a" stroke-dasharray="3 5"></line><circle cx="300.21826325969664" cy="105" r="2.5" fill="#7289a2"><title>8515421 · km 7.45</title></circle><line x1="326.7054871220605" x2="326.7054871220605" y1="104" y2="646" stroke="#385069" stroke-dasharray="none"></line><circle cx="326.7054871220605" cy="105" r="3.4" fill="#b6d4ef"><title>Pratteln · km 8.33813</title></circle><text class="station" x="326.7054871220605" y="94" transform="rotate(-49 326.7054871220605 94)">Pratteln</text><line x1="337.5032067596457" x2="337.5032067596457" y1="104" y2="646" stroke="#24364a" stroke-dasharray="3 5"></line><circle cx="337.5032067596457" cy="105" r="2.5" fill="#7289a2"><title>8515420 · km 8.7</title></circle><line x1="441.90104855950324" x2="441.90104855950324" y1="104" y2="646" stroke="#385069" stroke-dasharray="none"></line><circle cx="441.90104855950324" cy="105" r="3.4" fill="#b6d4ef"><title>Frenkendorf-Füllinsdorf · km 12.19992</title></circle><text class="station" x="441.90104855950324" y="94" transform="rotate(-49 441.90104855950324 94)">Frenkendorf-Füllinsdorf</text><line x1="490.6100987478367" x2="490.6100987478367" y1="104" y2="646" stroke="#24364a" stroke-dasharray="3 5"></line><circle cx="490.6100987478367" cy="105" r="2.5" fill="#7289a2"><title>8515272 · km 13.83314</title></circle><line x1="506.8066782042146" x2="506.8066782042146" y1="104" y2="646" stroke="#385069" stroke-dasharray="none"></line><circle cx="506.8066782042146" cy="105" r="3.4" fill="#b6d4ef"><title>Liestal · km 14.376</title></circle><text class="station" x="506.8066782042146" y="94" transform="rotate(-49 506.8066782042146 94)">Liestal</text><line x1="586.2981777461061" x2="586.2981777461061" y1="104" y2="646" stroke="#385069" stroke-dasharray="none"></line><circle cx="586.2981777461061" cy="105" r="3.4" fill="#b6d4ef"><title>Lausen · km 17.04112</title></circle><text class="station" x="586.2981777461061" y="94" transform="rotate(-49 586.2981777461061 94)">Lausen</text><line x1="649.2351623740201" x2="649.2351623740201" y1="104" y2="646" stroke="#385069" stroke-dasharray="none"></line><circle cx="649.2351623740201" cy="105" r="3.4" fill="#b6d4ef"><title>Itingen · km 19.151</title></circle><text class="station" x="649.2351623740201" y="94" transform="rotate(-49 649.2351623740201 94)">Itingen</text><line x1="707.5189860531406" x2="707.5189860531406" y1="104" y2="646" stroke="#385069" stroke-dasharray="none"></line><circle cx="707.5189860531406" cy="105" r="3.4" fill="#b6d4ef"><title>Sissach · km 21.105</title></circle><text class="station" x="707.5189860531406" y="94" transform="rotate(-49 707.5189860531406 94)">Sissach</text><line x1="795.4517968034205" x2="795.4517968034205" y1="104" y2="646" stroke="#385069" stroke-dasharray="none"></line><circle cx="795.4517968034205" cy="105" r="3.4" fill="#b6d4ef"><title>Gelterkinden · km 24.05343</title></circle><text class="station" x="795.4517968034205" y="94" transform="rotate(-49 795.4517968034205 94)">Gelterkinden</text><line x1="917.9552071668533" x2="917.9552071668533" y1="104" y2="646" stroke="#385069" stroke-dasharray="none"></line><circle cx="917.9552071668533" cy="105" r="3.4" fill="#b6d4ef"><title>Tecknau · km 28.16</title></circle><text class="station" x="917.9552071668533" y="94" transform="rotate(-49 917.9552071668533 94)">Tecknau</text><line x1="1015.3136516339204" x2="1015.3136516339204" y1="104" y2="646" stroke="#24364a" stroke-dasharray="3 5"></line><circle cx="1015.3136516339204" cy="105" r="2.5" fill="#7289a2"><title>8500029 · km 31.424</title></circle><line x1="1093.194441616614" x2="1093.194441616614" y1="104" y2="646" stroke="#24364a" stroke-dasharray="3 5"></line><circle cx="1093.194441616614" cy="105" r="2.5" fill="#7289a2"><title>8500247 · km 34.035</title></circle><line x1="1170.1207370457091" x2="1170.1207370457091" y1="104" y2="646" stroke="#24364a" stroke-dasharray="3 5"></line><circle cx="1170.1207370457091" cy="105" r="2.5" fill="#7289a2"><title>8500241 · km 36.614</title></circle><line x1="1194.7586277104754" x2="1194.7586277104754" y1="104" y2="646" stroke="#24364a" stroke-dasharray="3 5"></line><circle cx="1194.7586277104754" cy="105" r="2.5" fill="#7289a2"><title>8500243 · km 37.44</title></circle><line x1="1250" x2="1250" y1="104" y2="646" stroke="#385069" stroke-dasharray="none"></line><circle cx="1250" cy="105" r="3.4" fill="#b6d4ef"><title>Olten · km 39.29245</title></circle><text class="station" x="1250" y="94" transform="rotate(-49 1250 94)">Olten</text><text x="78" y="671">0 km</text><text x="1250" y="671" text-anchor="end">39.29 km</text><g clip-path="url(#plot)"><g class="train west" tabindex="0" role="button" aria-label="S3 17324" aria-pressed="false"><polyline points="1250,-256.9666666666667 1250,-256.9666666666667 917.9552071668533,-195.59999999999997 917.9552071668533,-195.59999999999997 795.4517968034205,-169.3 795.4517968034205,-169.3 707.5189860531406,-134.23333333333335 707.5189860531406,-134.23333333333335 649.2351623740201,-116.70000000000002 649.2351623740201,-116.70000000000002 586.2981777461061,-99.16666666666669 586.2981777461061,-99.16666666666669 506.8066782042146,-64.1 506.8066782042146,-55.333333333333314 441.90104855950324,-29.03333333333333 441.90104855950324,-29.03333333333333 326.7054871220605,-2.7333333333333343 326.7054871220605,6.033333333333331 222.33747327700297,32.33333333333334 222.33747327700297,32.33333333333334 78,84.93333333333334 78,190.13333333333333" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="1250,-256.9666666666667 1250,-256.9666666666667 917.9552071668533,-195.59999999999997 917.9552071668533,-195.59999999999997 795.4517968034205,-169.3 795.4517968034205,-169.3 707.5189860531406,-134.23333333333335 707.5189860531406,-134.23333333333335 649.2351623740201,-116.70000000000002 649.2351623740201,-116.70000000000002 586.2981777461061,-99.16666666666669 586.2981777461061,-99.16666666666669 506.8066782042146,-64.1 506.8066782042146,-55.333333333333314 441.90104855950324,-29.03333333333333 441.90104855950324,-29.03333333333333 326.7054871220605,-2.7333333333333343 326.7054871220605,6.033333333333331 222.33747327700297,32.33333333333334 222.33747327700297,32.33333333333334 78,84.93333333333334 78,190.13333333333333" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="1250" cy="-256.9666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="917.9552071668533" cy="-195.59999999999997" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="795.4517968034205" cy="-169.3" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="-134.23333333333335" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="649.2351623740201" cy="-116.70000000000002" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="586.2981777461061" cy="-99.16666666666669" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="-64.1" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="-29.03333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="-2.7333333333333343" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="32.33333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="84.93333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle></g><g class="train east" tabindex="0" role="button" aria-label="S3 17323" aria-pressed="false"><polyline points="78,-239.43333333333334 78,-143 222.33747327700297,-90.4 222.33747327700297,-90.4 326.7054871220605,-55.333333333333314 326.7054871220605,-55.333333333333314 441.90104855950324,-29.03333333333333 441.90104855950324,-29.03333333333333 506.8066782042146,6.033333333333331 506.8066782042146,6.033333333333331 586.2981777461061,32.33333333333334 586.2981777461061,32.33333333333334 649.2351623740201,49.866666666666674 649.2351623740201,49.866666666666674 707.5189860531406,76.16666666666667 707.5189860531406,76.16666666666667 795.4517968034205,102.46666666666667 795.4517968034205,102.46666666666667 917.9552071668533,137.53333333333333 917.9552071668533,137.53333333333333 1250,207.66666666666666 1250,207.66666666666666" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,-239.43333333333334 78,-143 222.33747327700297,-90.4 222.33747327700297,-90.4 326.7054871220605,-55.333333333333314 326.7054871220605,-55.333333333333314 441.90104855950324,-29.03333333333333 441.90104855950324,-29.03333333333333 506.8066782042146,6.033333333333331 506.8066782042146,6.033333333333331 586.2981777461061,32.33333333333334 586.2981777461061,32.33333333333334 649.2351623740201,49.866666666666674 649.2351623740201,49.866666666666674 707.5189860531406,76.16666666666667 707.5189860531406,76.16666666666667 795.4517968034205,102.46666666666667 795.4517968034205,102.46666666666667 917.9552071668533,137.53333333333333 917.9552071668533,137.53333333333333 1250,207.66666666666666 1250,207.66666666666666" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="-239.43333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="-90.4" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="-55.333333333333314" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="-29.03333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="6.033333333333331" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="586.2981777461061" cy="32.33333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="649.2351623740201" cy="49.866666666666674" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="76.16666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="795.4517968034205" cy="102.46666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="917.9552071668533" cy="137.53333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="1250" cy="207.66666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="1083.9776035834266" y="168.6" text-anchor="middle" transform="rotate(11.926518187801525 1083.9776035834266 172.6)">17323</text></g><g class="train east" tabindex="0" role="button" aria-label="IR37 2261" aria-pressed="false"><polyline points="78,-29.03333333333333 78,-29.03333333333333 506.8066782042146,58.63333333333333 506.8066782042146,58.63333333333333 707.5189860531406,120 707.5189860531406,120 795.4517968034205,155.06666666666666 795.4517968034205,155.06666666666666" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,-29.03333333333333 78,-29.03333333333333 506.8066782042146,58.63333333333333 506.8066782042146,58.63333333333333 707.5189860531406,120 707.5189860531406,120 795.4517968034205,155.06666666666666 795.4517968034205,155.06666666666666" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="-29.03333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="58.63333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="120" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="795.4517968034205" cy="155.06666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="761.5157500689969" y="137.53333333333333" text-anchor="middle" transform="rotate(21.741586005187035 761.5157500689969 141.53333333333333)">2261</text></g><g class="train east" tabindex="0" role="button" aria-label="S33 17525" aria-pressed="false"><polyline points="78,-11.5 78,-11.5 222.33747327700297,41.10000000000001 222.33747327700297,41.10000000000001 326.7054871220605,76.16666666666667 326.7054871220605,84.93333333333334 441.90104855950324,120 441.90104855950324,120 506.8066782042146,155.06666666666666 506.8066782042146,155.06666666666666 649.2351623740201,190.13333333333333 649.2351623740201,190.13333333333333 707.5189860531406,225.2 707.5189860531406,225.2" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,-11.5 78,-11.5 222.33747327700297,41.10000000000001 222.33747327700297,41.10000000000001 326.7054871220605,76.16666666666667 326.7054871220605,84.93333333333334 441.90104855950324,120 441.90104855950324,120 506.8066782042146,155.06666666666666 506.8066782042146,155.06666666666666 649.2351623740201,190.13333333333333 649.2351623740201,190.13333333333333 707.5189860531406,225.2 707.5189860531406,225.2" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="-11.5" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="41.10000000000001" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="76.16666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="120" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="155.06666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="649.2351623740201" cy="190.13333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="225.2" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="578.0209202891174" y="168.6" text-anchor="middle" transform="rotate(13.831437806539176 578.0209202891174 172.6)">17525</text></g><g class="train west" tabindex="0" role="button" aria-label="S3 17326" aria-pressed="false"><polyline points="1250,14.799999999999997 1250,14.799999999999997 917.9552071668533,76.16666666666667 917.9552071668533,76.16666666666667 795.4517968034205,102.46666666666667 795.4517968034205,102.46666666666667 707.5189860531406,137.53333333333333 707.5189860531406,137.53333333333333 649.2351623740201,155.06666666666666 649.2351623740201,155.06666666666666 586.2981777461061,172.6 586.2981777461061,172.6 506.8066782042146,207.66666666666666 506.8066782042146,207.66666666666666 441.90104855950324,233.96666666666667 441.90104855950324,233.96666666666667 326.7054871220605,260.26666666666665 326.7054871220605,269.0333333333333 222.33747327700297,295.3333333333333 222.33747327700297,295.3333333333333 78,347.93333333333334 78,453.1333333333333" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="1250,14.799999999999997 1250,14.799999999999997 917.9552071668533,76.16666666666667 917.9552071668533,76.16666666666667 795.4517968034205,102.46666666666667 795.4517968034205,102.46666666666667 707.5189860531406,137.53333333333333 707.5189860531406,137.53333333333333 649.2351623740201,155.06666666666666 649.2351623740201,155.06666666666666 586.2981777461061,172.6 586.2981777461061,172.6 506.8066782042146,207.66666666666666 506.8066782042146,207.66666666666666 441.90104855950324,233.96666666666667 441.90104855950324,233.96666666666667 326.7054871220605,260.26666666666665 326.7054871220605,269.0333333333333 222.33747327700297,295.3333333333333 222.33747327700297,295.3333333333333 78,347.93333333333334 78,453.1333333333333" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="1250" cy="14.799999999999997" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="917.9552071668533" cy="76.16666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="795.4517968034205" cy="102.46666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="137.53333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="649.2351623740201" cy="155.06666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="586.2981777461061" cy="172.6" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="207.66666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="233.96666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="260.26666666666665" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="295.3333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="347.93333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="150.16873663850149" y="317.6333333333333" text-anchor="middle" transform="rotate(-20.022940430523803 150.16873663850149 321.6333333333333)">17326</text></g><g class="train east" tabindex="0" role="button" aria-label="ICE 271" aria-pressed="false"><polyline points="78,14.799999999999997 78,383 1250,602.1666666666666 1250,628.4666666666667" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,14.799999999999997 78,383 1250,602.1666666666666 1250,628.4666666666667" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="14.799999999999997" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="1250" cy="602.1666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="664" y="488.5833333333333" text-anchor="middle" transform="rotate(10.592103790152343 664 492.5833333333333)">271</text></g><g class="train east" tabindex="0" role="button" aria-label="S3 17325" aria-pressed="false"><polyline points="78,23.566666666666677 78,120 222.33747327700297,172.6 222.33747327700297,172.6 326.7054871220605,207.66666666666666 326.7054871220605,207.66666666666666 441.90104855950324,233.96666666666667 441.90104855950324,233.96666666666667 506.8066782042146,269.0333333333333 506.8066782042146,269.0333333333333 586.2981777461061,295.3333333333333 586.2981777461061,295.3333333333333 649.2351623740201,312.8666666666667 649.2351623740201,312.8666666666667 707.5189860531406,339.1666666666667 707.5189860531406,339.1666666666667 795.4517968034205,365.4666666666667 795.4517968034205,365.4666666666667 917.9552071668533,400.5333333333333 917.9552071668533,400.5333333333333 1250,470.66666666666663 1250,470.66666666666663" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,23.566666666666677 78,120 222.33747327700297,172.6 222.33747327700297,172.6 326.7054871220605,207.66666666666666 326.7054871220605,207.66666666666666 441.90104855950324,233.96666666666667 441.90104855950324,233.96666666666667 506.8066782042146,269.0333333333333 506.8066782042146,269.0333333333333 586.2981777461061,295.3333333333333 586.2981777461061,295.3333333333333 649.2351623740201,312.8666666666667 649.2351623740201,312.8666666666667 707.5189860531406,339.1666666666667 707.5189860531406,339.1666666666667 795.4517968034205,365.4666666666667 795.4517968034205,365.4666666666667 917.9552071668533,400.5333333333333 917.9552071668533,400.5333333333333 1250,470.66666666666663 1250,470.66666666666663" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="23.566666666666677" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="172.6" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="207.66666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="233.96666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="269.0333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="586.2981777461061" cy="295.3333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="649.2351623740201" cy="312.8666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="339.1666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="795.4517968034205" cy="365.4666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="917.9552071668533" cy="400.5333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="1250" cy="470.66666666666663" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="1083.9776035834266" y="431.59999999999997" text-anchor="middle" transform="rotate(11.926518187801525 1083.9776035834266 435.59999999999997)">17325</text></g><g class="train west" tabindex="0" role="button" aria-label="IR37 2256" aria-pressed="false"><polyline points="795.4517968034205,58.63333333333333 795.4517968034205,58.63333333333333 707.5189860531406,93.7 707.5189860531406,93.7 506.8066782042146,155.06666666666666 506.8066782042146,163.83333333333331 78,260.26666666666665 78,260.26666666666665" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="795.4517968034205,58.63333333333333 795.4517968034205,58.63333333333333 707.5189860531406,93.7 707.5189860531406,93.7 506.8066782042146,155.06666666666666 506.8066782042146,163.83333333333331 78,260.26666666666665 78,260.26666666666665" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="795.4517968034205" cy="58.63333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="93.7" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="155.06666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="260.26666666666665" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="292.40333910210734" y="208.04999999999998" text-anchor="middle" transform="rotate(-12.674257254654654 292.40333910210734 212.04999999999998)">2256</text></g><g class="train west" tabindex="0" role="button" aria-label="S33 17526" aria-pressed="false"><polyline points="506.8066782042146,84.93333333333334 506.8066782042146,84.93333333333334 441.90104855950324,111.23333333333333 441.90104855950324,111.23333333333333 326.7054871220605,146.3 326.7054871220605,155.06666666666666 222.33747327700297,190.13333333333333 222.33747327700297,190.13333333333333 78,251.5 78,251.5" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="506.8066782042146,84.93333333333334 506.8066782042146,84.93333333333334 441.90104855950324,111.23333333333333 441.90104855950324,111.23333333333333 326.7054871220605,146.3 326.7054871220605,155.06666666666666 222.33747327700297,190.13333333333333 222.33747327700297,190.13333333333333 78,251.5 78,251.5" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="506.8066782042146" cy="84.93333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="111.23333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="146.3" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="190.13333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="251.5" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="150.16873663850149" y="216.81666666666666" text-anchor="middle" transform="rotate(-23.033305628752817 150.16873663850149 220.81666666666666)">17526</text></g><g class="train east" tabindex="0" role="button" aria-label="IC61 10271" aria-pressed="false"><polyline points="78,102.46666666666667 78,102.46666666666667 506.8066782042146,190.13333333333333 506.8066782042146,190.13333333333333 1250,339.1666666666667 1250,374.23333333333335" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,102.46666666666667 78,102.46666666666667 506.8066782042146,190.13333333333333 506.8066782042146,190.13333333333333 1250,339.1666666666667 1250,374.23333333333335" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="102.46666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="190.13333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="1250" cy="339.1666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="878.4033391021073" y="260.65" text-anchor="middle" transform="rotate(11.339185856811506 878.4033391021073 264.65)">10271</text></g><g class="train west" tabindex="0" role="button" aria-label="ICE 74" aria-pressed="false"><polyline points="1250,120 1250,155.06666666666666 78,374.23333333333335 78,523.2666666666667" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="1250,120 1250,155.06666666666666 78,374.23333333333335 78,523.2666666666667" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="1250" cy="120" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="374.23333333333335" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="664" y="260.65" text-anchor="middle" transform="rotate(-10.592103790152347 664 264.65)">74</text></g><g class="train west" tabindex="0" role="button" aria-label="S1 17226" aria-pressed="false"><polyline points="326.7054871220605,137.53333333333333 326.7054871220605,137.53333333333333 222.33747327700297,163.83333333333331 222.33747327700297,163.83333333333331 78,225.2 78,225.2" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="326.7054871220605,137.53333333333333 326.7054871220605,137.53333333333333 222.33747327700297,163.83333333333331 222.33747327700297,163.83333333333331 78,225.2 78,225.2" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="326.7054871220605" cy="137.53333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="163.83333333333331" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="225.2" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="150.16873663850149" y="190.51666666666665" text-anchor="middle" transform="rotate(-23.033305628752817 150.16873663850149 194.51666666666665)">17226</text></g><g class="train east" tabindex="0" role="button" aria-label="IR26 2315" aria-pressed="false"><polyline points="78,155.06666666666666 78,155.06666666666666 1250,365.4666666666667 1250,383" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,155.06666666666666 78,155.06666666666666 1250,365.4666666666667 1250,383" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="155.06666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="1250" cy="365.4666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="664" y="256.26666666666665" text-anchor="middle" transform="rotate(10.177453863237563 664 260.26666666666665)">2315</text></g><g class="train west" tabindex="0" role="button" aria-label="IR27 2460" aria-pressed="false"><polyline points="1250,207.66666666666666 1250,225.2 795.4517968034205,312.8666666666667 795.4517968034205,312.8666666666667 707.5189860531406,347.93333333333334 707.5189860531406,356.70000000000005 506.8066782042146,409.3 506.8066782042146,418.06666666666666 78,505.7333333333333 78,505.7333333333333" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="1250,207.66666666666666 1250,225.2 795.4517968034205,312.8666666666667 795.4517968034205,312.8666666666667 707.5189860531406,347.93333333333334 707.5189860531406,356.70000000000005 506.8066782042146,409.3 506.8066782042146,418.06666666666666 78,505.7333333333333 78,505.7333333333333" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="1250" cy="207.66666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="795.4517968034205" cy="312.8666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="347.93333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="409.3" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="505.7333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="1022.7258984017103" y="265.0333333333333" text-anchor="middle" transform="rotate(-10.916344111379981 1022.7258984017103 269.0333333333333)">2460</text></g><g class="train east" tabindex="0" role="button" aria-label="S33 17527" aria-pressed="false"><polyline points="78,251.5 78,251.5 222.33747327700297,304.1 222.33747327700297,304.1 326.7054871220605,339.1666666666667 326.7054871220605,347.93333333333334 441.90104855950324,383 441.90104855950324,383 506.8066782042146,418.06666666666666 506.8066782042146,418.06666666666666" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,251.5 78,251.5 222.33747327700297,304.1 222.33747327700297,304.1 326.7054871220605,339.1666666666667 326.7054871220605,347.93333333333334 441.90104855950324,383 441.90104855950324,383 506.8066782042146,418.06666666666666 506.8066782042146,418.06666666666666" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="251.5" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="304.1" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="339.1666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="383" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="418.06666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="150.16873663850149" y="273.8" text-anchor="middle" transform="rotate(20.022940430523803 150.16873663850149 277.8)">17527</text></g><g class="train east" tabindex="0" role="button" aria-label="IR27 2463" aria-pressed="false"><polyline points="78,260.26666666666665 78,260.26666666666665 506.8066782042146,339.1666666666667 506.8066782042146,347.93333333333334 707.5189860531406,409.3 707.5189860531406,409.3 795.4517968034205,444.3666666666667 795.4517968034205,444.3666666666667 1250,549.5666666666666 1250,558.3333333333334" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,260.26666666666665 78,260.26666666666665 506.8066782042146,339.1666666666667 506.8066782042146,347.93333333333334 707.5189860531406,409.3 707.5189860531406,409.3 795.4517968034205,444.3666666666667 795.4517968034205,444.3666666666667 1250,549.5666666666666 1250,558.3333333333334" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="260.26666666666665" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="339.1666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="409.3" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="795.4517968034205" cy="444.3666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="1250" cy="549.5666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="1022.7258984017103" y="492.96666666666664" text-anchor="middle" transform="rotate(13.031024357964384 1022.7258984017103 496.96666666666664)">2463</text></g><g class="train west" tabindex="0" role="button" aria-label="S3 17328" aria-pressed="false"><polyline points="1250,269.0333333333333 1250,269.0333333333333 917.9552071668533,330.4 917.9552071668533,330.4 795.4517968034205,356.70000000000005 795.4517968034205,356.70000000000005 707.5189860531406,391.7666666666667 707.5189860531406,391.7666666666667 649.2351623740201,409.3 649.2351623740201,409.3 586.2981777461061,426.83333333333337 586.2981777461061,426.83333333333337 506.8066782042146,461.90000000000003 506.8066782042146,470.66666666666663 441.90104855950324,496.9666666666667 441.90104855950324,496.9666666666667 326.7054871220605,523.2666666666667 326.7054871220605,532.0333333333333 222.33747327700297,558.3333333333334 222.33747327700297,558.3333333333334 78,610.9333333333334 78,716.1333333333333" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="1250,269.0333333333333 1250,269.0333333333333 917.9552071668533,330.4 917.9552071668533,330.4 795.4517968034205,356.70000000000005 795.4517968034205,356.70000000000005 707.5189860531406,391.7666666666667 707.5189860531406,391.7666666666667 649.2351623740201,409.3 649.2351623740201,409.3 586.2981777461061,426.83333333333337 586.2981777461061,426.83333333333337 506.8066782042146,461.90000000000003 506.8066782042146,470.66666666666663 441.90104855950324,496.9666666666667 441.90104855950324,496.9666666666667 326.7054871220605,523.2666666666667 326.7054871220605,532.0333333333333 222.33747327700297,558.3333333333334 222.33747327700297,558.3333333333334 78,610.9333333333334 78,716.1333333333333" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="1250" cy="269.0333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="917.9552071668533" cy="330.4" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="795.4517968034205" cy="356.70000000000005" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="391.7666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="649.2351623740201" cy="409.3" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="586.2981777461061" cy="426.83333333333337" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="461.90000000000003" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="496.9666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="523.2666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="558.3333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="610.9333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="1083.9776035834266" y="295.71666666666664" text-anchor="middle" transform="rotate(-10.47093686652613 1083.9776035834266 299.71666666666664)">17328</text></g><g class="train west" tabindex="0" role="button" aria-label="S33 17528" aria-pressed="false"><polyline points="707.5189860531406,277.79999999999995 707.5189860531406,277.79999999999995 649.2351623740201,295.3333333333333 649.2351623740201,295.3333333333333 506.8066782042146,339.1666666666667 506.8066782042146,347.93333333333334 441.90104855950324,374.23333333333335 441.90104855950324,374.23333333333335 326.7054871220605,409.3 326.7054871220605,418.06666666666666 222.33747327700297,453.1333333333333 222.33747327700297,453.1333333333333 78,514.5 78,514.5" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="707.5189860531406,277.79999999999995 707.5189860531406,277.79999999999995 649.2351623740201,295.3333333333333 649.2351623740201,295.3333333333333 506.8066782042146,339.1666666666667 506.8066782042146,347.93333333333334 441.90104855950324,374.23333333333335 441.90104855950324,374.23333333333335 326.7054871220605,409.3 326.7054871220605,418.06666666666666 222.33747327700297,453.1333333333333 222.33747327700297,453.1333333333333 78,514.5 78,514.5" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="707.5189860531406" cy="277.79999999999995" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="649.2351623740201" cy="295.3333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="339.1666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="374.23333333333335" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="409.3" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="453.1333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="514.5" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="150.16873663850149" y="479.81666666666666" text-anchor="middle" transform="rotate(-23.033305628752817 150.16873663850149 483.81666666666666)">17528</text></g><g class="train east" tabindex="0" role="button" aria-label="S1 17129" aria-pressed="false"><polyline points="78,286.56666666666666 78,286.56666666666666 222.33747327700297,330.4 222.33747327700297,330.4 326.7054871220605,365.4666666666667 326.7054871220605,365.4666666666667" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,286.56666666666666 78,286.56666666666666 222.33747327700297,330.4 222.33747327700297,330.4 326.7054871220605,365.4666666666667 326.7054871220605,365.4666666666667" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="286.56666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="330.4" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="365.4666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="150.16873663850149" y="304.48333333333335" text-anchor="middle" transform="rotate(16.89282453627105 150.16873663850149 308.48333333333335)">17129</text></g><g class="train east" tabindex="0" role="button" aria-label="S3 17327" aria-pressed="false"><polyline points="78,286.56666666666666 78,383 222.33747327700297,435.59999999999997 222.33747327700297,435.59999999999997 326.7054871220605,470.66666666666663 326.7054871220605,470.66666666666663 441.90104855950324,496.9666666666667 441.90104855950324,496.9666666666667 506.8066782042146,532.0333333333333 506.8066782042146,532.0333333333333 586.2981777461061,558.3333333333334 586.2981777461061,558.3333333333334 649.2351623740201,575.8666666666667 649.2351623740201,575.8666666666667 707.5189860531406,602.1666666666666 707.5189860531406,602.1666666666666 795.4517968034205,628.4666666666667 795.4517968034205,628.4666666666667 917.9552071668533,663.5333333333334 917.9552071668533,663.5333333333334 1250,733.6666666666667 1250,733.6666666666667" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,286.56666666666666 78,383 222.33747327700297,435.59999999999997 222.33747327700297,435.59999999999997 326.7054871220605,470.66666666666663 326.7054871220605,470.66666666666663 441.90104855950324,496.9666666666667 441.90104855950324,496.9666666666667 506.8066782042146,532.0333333333333 506.8066782042146,532.0333333333333 586.2981777461061,558.3333333333334 586.2981777461061,558.3333333333334 649.2351623740201,575.8666666666667 649.2351623740201,575.8666666666667 707.5189860531406,602.1666666666666 707.5189860531406,602.1666666666666 795.4517968034205,628.4666666666667 795.4517968034205,628.4666666666667 917.9552071668533,663.5333333333334 917.9552071668533,663.5333333333334 1250,733.6666666666667 1250,733.6666666666667" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="286.56666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="435.59999999999997" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="470.66666666666663" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="496.9666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="532.0333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="586.2981777461061" cy="558.3333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="649.2351623740201" cy="575.8666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="602.1666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="795.4517968034205" cy="628.4666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="917.9552071668533" cy="663.5333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="1250" cy="733.6666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="150.16873663850149" y="405.29999999999995" text-anchor="middle" transform="rotate(20.022940430523786 150.16873663850149 409.29999999999995)">17327</text></g><g class="train west" tabindex="0" role="button" aria-label="IC21 664" aria-pressed="false"><polyline points="1250,365.4666666666667 1250,383 78,602.1666666666666 78,602.1666666666666" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="1250,365.4666666666667 1250,383 78,602.1666666666666 78,602.1666666666666" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="1250" cy="365.4666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="602.1666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="664" y="488.5833333333333" text-anchor="middle" transform="rotate(-10.592103790152343 664 492.5833333333333)">664</text></g><g class="train west" tabindex="0" role="button" aria-label="IC61 10960" aria-pressed="false"><polyline points="1250,383 1250,409.3 506.8066782042146,549.5666666666666 506.8066782042146,549.5666666666666 78,646 78,646" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="1250,383 1250,409.3 506.8066782042146,549.5666666666666 506.8066782042146,549.5666666666666 78,646 78,646" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="1250" cy="383" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="549.5666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="646" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="878.4033391021073" y="475.4333333333333" text-anchor="middle" transform="rotate(-10.688002652872054 878.4033391021073 479.4333333333333)">10960</text></g><g class="train west" tabindex="0" role="button" aria-label="S1 17128" aria-pressed="false"><polyline points="326.7054871220605,400.5333333333333 326.7054871220605,400.5333333333333 222.33747327700297,426.83333333333337 222.33747327700297,426.83333333333337 78,488.2 78,488.2" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="326.7054871220605,400.5333333333333 326.7054871220605,400.5333333333333 222.33747327700297,426.83333333333337 222.33747327700297,426.83333333333337 78,488.2 78,488.2" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="326.7054871220605" cy="400.5333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="426.83333333333337" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="488.2" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="150.16873663850149" y="453.51666666666665" text-anchor="middle" transform="rotate(-23.0333056287528 150.16873663850149 457.51666666666665)">17128</text></g><g class="train east" tabindex="0" role="button" aria-label="IR37 2263" aria-pressed="false"><polyline points="78,496.9666666666667 78,496.9666666666667 506.8066782042146,584.6333333333333 506.8066782042146,584.6333333333333 707.5189860531406,646 707.5189860531406,646 795.4517968034205,681.0666666666666 795.4517968034205,681.0666666666666" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,496.9666666666667 78,496.9666666666667 506.8066782042146,584.6333333333333 506.8066782042146,584.6333333333333 707.5189860531406,646 707.5189860531406,646 795.4517968034205,681.0666666666666 795.4517968034205,681.0666666666666" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="496.9666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="584.6333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="646" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="795.4517968034205" cy="681.0666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="292.40333910210734" y="536.8" text-anchor="middle" transform="rotate(11.554514542482163 292.40333910210734 540.8)">2263</text></g><g class="train east" tabindex="0" role="button" aria-label="S33 17529" aria-pressed="false"><polyline points="78,514.5 78,514.5 222.33747327700297,567.0999999999999 222.33747327700297,567.0999999999999 326.7054871220605,602.1666666666666 326.7054871220605,610.9333333333334 441.90104855950324,646 441.90104855950324,646 506.8066782042146,681.0666666666666 506.8066782042146,681.0666666666666" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,514.5 78,514.5 222.33747327700297,567.0999999999999 222.33747327700297,567.0999999999999 326.7054871220605,602.1666666666666 326.7054871220605,610.9333333333334 441.90104855950324,646 441.90104855950324,646 506.8066782042146,681.0666666666666 506.8066782042146,681.0666666666666" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="514.5" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="567.0999999999999" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="602.1666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="646" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="681.0666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="150.16873663850149" y="536.8" text-anchor="middle" transform="rotate(20.022940430523764 150.16873663850149 540.8)">17529</text></g><g class="train west" tabindex="0" role="button" aria-label="S3 17330" aria-pressed="false"><polyline points="1250,540.8 1250,540.8 917.9552071668533,602.1666666666666 917.9552071668533,602.1666666666666 795.4517968034205,628.4666666666667 795.4517968034205,628.4666666666667 707.5189860531406,663.5333333333334 707.5189860531406,663.5333333333334 649.2351623740201,681.0666666666666 649.2351623740201,681.0666666666666 586.2981777461061,698.6 586.2981777461061,698.6 506.8066782042146,733.6666666666667 506.8066782042146,733.6666666666667 441.90104855950324,759.9666666666666 441.90104855950324,759.9666666666666 326.7054871220605,786.2666666666667 326.7054871220605,795.0333333333334 222.33747327700297,821.3333333333333 222.33747327700297,821.3333333333333 78,873.9333333333334 78,979.1333333333333" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="1250,540.8 1250,540.8 917.9552071668533,602.1666666666666 917.9552071668533,602.1666666666666 795.4517968034205,628.4666666666667 795.4517968034205,628.4666666666667 707.5189860531406,663.5333333333334 707.5189860531406,663.5333333333334 649.2351623740201,681.0666666666666 649.2351623740201,681.0666666666666 586.2981777461061,698.6 586.2981777461061,698.6 506.8066782042146,733.6666666666667 506.8066782042146,733.6666666666667 441.90104855950324,759.9666666666666 441.90104855950324,759.9666666666666 326.7054871220605,786.2666666666667 326.7054871220605,795.0333333333334 222.33747327700297,821.3333333333333 222.33747327700297,821.3333333333333 78,873.9333333333334 78,979.1333333333333" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="1250" cy="540.8" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="917.9552071668533" cy="602.1666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="795.4517968034205" cy="628.4666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="663.5333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="649.2351623740201" cy="681.0666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="586.2981777461061" cy="698.6" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="733.6666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="759.9666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="786.2666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="821.3333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="873.9333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="1083.9776035834266" y="567.4833333333333" text-anchor="middle" transform="rotate(-10.47093686652613 1083.9776035834266 571.4833333333333)">17330</text></g><g class="train east" tabindex="0" role="button" aria-label="S1 17231" aria-pressed="false"><polyline points="78,549.5666666666666 78,549.5666666666666 222.33747327700297,593.4000000000001 222.33747327700297,593.4000000000001 326.7054871220605,628.4666666666667 326.7054871220605,628.4666666666667" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,549.5666666666666 78,549.5666666666666 222.33747327700297,593.4000000000001 222.33747327700297,593.4000000000001 326.7054871220605,628.4666666666667 326.7054871220605,628.4666666666667" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="549.5666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="593.4000000000001" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="628.4666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="150.16873663850149" y="567.4833333333333" text-anchor="middle" transform="rotate(16.89282453627111 150.16873663850149 571.4833333333333)">17231</text></g><g class="train east" tabindex="0" role="button" aria-label="S3 17329" aria-pressed="false"><polyline points="78,549.5666666666666 78,646 222.33747327700297,698.6 222.33747327700297,698.6 326.7054871220605,733.6666666666667 326.7054871220605,733.6666666666667 441.90104855950324,759.9666666666666 441.90104855950324,759.9666666666666 506.8066782042146,795.0333333333334 506.8066782042146,795.0333333333334 586.2981777461061,821.3333333333333 586.2981777461061,821.3333333333333 649.2351623740201,838.8666666666667 649.2351623740201,838.8666666666667 707.5189860531406,865.1666666666667 707.5189860531406,865.1666666666667 795.4517968034205,891.4666666666666 795.4517968034205,891.4666666666666 917.9552071668533,926.5333333333334 917.9552071668533,926.5333333333334 1250,996.6666666666667 1250,996.6666666666667" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,549.5666666666666 78,646 222.33747327700297,698.6 222.33747327700297,698.6 326.7054871220605,733.6666666666667 326.7054871220605,733.6666666666667 441.90104855950324,759.9666666666666 441.90104855950324,759.9666666666666 506.8066782042146,795.0333333333334 506.8066782042146,795.0333333333334 586.2981777461061,821.3333333333333 586.2981777461061,821.3333333333333 649.2351623740201,838.8666666666667 649.2351623740201,838.8666666666667 707.5189860531406,865.1666666666667 707.5189860531406,865.1666666666667 795.4517968034205,891.4666666666666 795.4517968034205,891.4666666666666 917.9552071668533,926.5333333333334 917.9552071668533,926.5333333333334 1250,996.6666666666667 1250,996.6666666666667" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="549.5666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="698.6" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="733.6666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="759.9666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="795.0333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="586.2981777461061" cy="821.3333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="649.2351623740201" cy="838.8666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="865.1666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="795.4517968034205" cy="891.4666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="917.9552071668533" cy="926.5333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="1250" cy="996.6666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle></g><g class="train west" tabindex="0" role="button" aria-label="IR37 2258" aria-pressed="false"><polyline points="795.4517968034205,584.6333333333333 795.4517968034205,584.6333333333333 707.5189860531406,619.7 707.5189860531406,619.7 506.8066782042146,681.0666666666666 506.8066782042146,689.8333333333333 78,786.2666666666667 78,786.2666666666667" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="795.4517968034205,584.6333333333333 795.4517968034205,584.6333333333333 707.5189860531406,619.7 707.5189860531406,619.7 506.8066782042146,681.0666666666666 506.8066782042146,689.8333333333333 78,786.2666666666667 78,786.2666666666667" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="795.4517968034205" cy="584.6333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="707.5189860531406" cy="619.7" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="681.0666666666666" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="786.2666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="751.4853914282805" y="598.1666666666667" text-anchor="middle" transform="rotate(-21.741586005187067 751.4853914282805 602.1666666666667)">2258</text></g><g class="train west" tabindex="0" role="button" aria-label="S33 17530" aria-pressed="false"><polyline points="506.8066782042146,610.9333333333334 506.8066782042146,610.9333333333334 441.90104855950324,637.2333333333333 441.90104855950324,637.2333333333333 326.7054871220605,672.3000000000001 326.7054871220605,681.0666666666666 222.33747327700297,716.1333333333333 222.33747327700297,716.1333333333333 78,777.5 78,777.5" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="506.8066782042146,610.9333333333334 506.8066782042146,610.9333333333334 441.90104855950324,637.2333333333333 441.90104855950324,637.2333333333333 326.7054871220605,672.3000000000001 326.7054871220605,681.0666666666666 222.33747327700297,716.1333333333333 222.33747327700297,716.1333333333333 78,777.5 78,777.5" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="506.8066782042146" cy="610.9333333333334" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="441.90104855950324" cy="637.2333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="326.7054871220605" cy="672.3000000000001" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="222.33747327700297" cy="716.1333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="78" cy="777.5" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="474.3538633818589" y="620.0833333333334" text-anchor="middle" transform="rotate(-22.057972326217605 474.3538633818589 624.0833333333334)">17530</text></g><g class="train east" tabindex="0" role="button" aria-label="IC61 10963" aria-pressed="false"><polyline points="78,628.4666666666667 78,628.4666666666667 506.8066782042146,716.1333333333333 506.8066782042146,716.1333333333333 1250,865.1666666666667 1250,900.2333333333333" fill="none" stroke="transparent" stroke-width="13"></polyline><polyline class="path" points="78,628.4666666666667 78,628.4666666666667 506.8066782042146,716.1333333333333 506.8066782042146,716.1333333333333 1250,865.1666666666667 1250,900.2333333333333" fill="none" stroke="currentColor" pointer-events="none"></polyline><circle class="stop" cx="78" cy="628.4666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="506.8066782042146" cy="716.1333333333333" r="2.5" fill="currentColor" pointer-events="none"></circle><circle class="stop" cx="1250" cy="865.1666666666667" r="2.5" fill="currentColor" pointer-events="none"></circle><text x="108.65234049520615" y="630.7333333333333" text-anchor="middle" transform="rotate(11.554514542482163 108.65234049520615 634.7333333333333)">10963</text></g></g></svg></div>
+<div class="details" id="details" aria-live="polite"><strong>Zug auswählen</strong><p>Mit der Maus über eine Linie fahren oder per Tab fokussieren. Klick oder Enter hält die Auswahl fest.</p></div>
+</section>
+<footer>Quelle: SBB-Betriebspunkte und GTFS-Sollfahrplan. Die Streckenzuordnung der Züge ist vorläufig. Zwischen veröffentlichten Halten werden die Linien grafisch verbunden. Betriebspunkte ohne Namen sind mit ihrer BPUIC hinterlegt.</footer>
+</main>
+<script id="data" type="application/json">
+{
+  "corridor": "basel-olten",
+  "service_date": "2026-11-05",
+  "timezone": "Europe/Zurich",
+  "window": {
+    "start_s": 28800,
+    "end_s": 32400
+  },
+  "gtfs_file": "gtfs.zip",
+  "points": [
+    {
+      "bpuic": "8500010",
+      "name": "Basel SBB",
+      "sloid": "ch:1:sloid:10",
+      "line_km": 0.0,
+      "distance_m": 0
+    },
+    {
+      "bpuic": "8515387",
+      "name": "8515387",
+      "sloid": "ch:1:sloid:15387",
+      "line_km": 0.531,
+      "distance_m": 531
+    },
+    {
+      "bpuic": "8515386",
+      "name": "8515386",
+      "sloid": "ch:1:sloid:15386",
+      "line_km": 1.13641,
+      "distance_m": 1136
+    },
+    {
+      "bpuic": "8515400",
+      "name": "8515400",
+      "sloid": "ch:1:sloid:15400",
+      "line_km": 1.518,
+      "distance_m": 1518
+    },
+    {
+      "bpuic": "8500020",
+      "name": "Muttenz",
+      "sloid": "ch:1:sloid:20",
+      "line_km": 4.83872,
+      "distance_m": 4839
+    },
+    {
+      "bpuic": "8515984",
+      "name": "8515984",
+      "sloid": "ch:1:sloid:15984",
+      "line_km": 5.58634,
+      "distance_m": 5586
+    },
+    {
+      "bpuic": "8515422",
+      "name": "8515422",
+      "sloid": "ch:1:sloid:15422",
+      "line_km": 6.86115,
+      "distance_m": 6861
+    },
+    {
+      "bpuic": "8515421",
+      "name": "8515421",
+      "sloid": "ch:1:sloid:15421",
+      "line_km": 7.45,
+      "distance_m": 7450
+    },
+    {
+      "bpuic": "8500021",
+      "name": "Pratteln",
+      "sloid": "ch:1:sloid:21",
+      "line_km": 8.33813,
+      "distance_m": 8338
+    },
+    {
+      "bpuic": "8515420",
+      "name": "8515420",
+      "sloid": "ch:1:sloid:15420",
+      "line_km": 8.7,
+      "distance_m": 8700
+    },
+    {
+      "bpuic": "8500022",
+      "name": "Frenkendorf-Füllinsdorf",
+      "sloid": "ch:1:sloid:22",
+      "line_km": 12.19992,
+      "distance_m": 12200
+    },
+    {
+      "bpuic": "8515272",
+      "name": "8515272",
+      "sloid": "ch:1:sloid:15272",
+      "line_km": 13.83314,
+      "distance_m": 13833
+    },
+    {
+      "bpuic": "8500023",
+      "name": "Liestal",
+      "sloid": "ch:1:sloid:23",
+      "line_km": 14.376,
+      "distance_m": 14376
+    },
+    {
+      "bpuic": "8500024",
+      "name": "Lausen",
+      "sloid": "ch:1:sloid:24",
+      "line_km": 17.04112,
+      "distance_m": 17041
+    },
+    {
+      "bpuic": "8500025",
+      "name": "Itingen",
+      "sloid": "ch:1:sloid:25",
+      "line_km": 19.151,
+      "distance_m": 19151
+    },
+    {
+      "bpuic": "8500026",
+      "name": "Sissach",
+      "sloid": "ch:1:sloid:26",
+      "line_km": 21.105,
+      "distance_m": 21105
+    },
+    {
+      "bpuic": "8500027",
+      "name": "Gelterkinden",
+      "sloid": "ch:1:sloid:27",
+      "line_km": 24.05343,
+      "distance_m": 24053
+    },
+    {
+      "bpuic": "8500028",
+      "name": "Tecknau",
+      "sloid": "ch:1:sloid:28",
+      "line_km": 28.16,
+      "distance_m": 28160
+    },
+    {
+      "bpuic": "8500029",
+      "name": "8500029",
+      "sloid": "ch:1:sloid:29",
+      "line_km": 31.424,
+      "distance_m": 31424
+    },
+    {
+      "bpuic": "8500247",
+      "name": "8500247",
+      "sloid": "ch:1:sloid:247",
+      "line_km": 34.035,
+      "distance_m": 34035
+    },
+    {
+      "bpuic": "8500241",
+      "name": "8500241",
+      "sloid": "ch:1:sloid:241",
+      "line_km": 36.614,
+      "distance_m": 36614
+    },
+    {
+      "bpuic": "8500243",
+      "name": "8500243",
+      "sloid": "ch:1:sloid:243",
+      "line_km": 37.44,
+      "distance_m": 37440
+    },
+    {
+      "bpuic": "8500218",
+      "name": "Olten",
+      "sloid": "ch:1:sloid:218",
+      "line_km": 39.29245,
+      "distance_m": 39292
+    }
+  ],
+  "trains": [
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.1140.j26",
+      "train_number": "17324",
+      "service": "S3",
+      "headsign": "Laufen",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 1,
+          "arrival_s": 26220,
+          "departure_s": 26220
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 2,
+          "arrival_s": 26640,
+          "departure_s": 26640
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 3,
+          "arrival_s": 26820,
+          "departure_s": 26820
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 4,
+          "arrival_s": 27060,
+          "departure_s": 27060
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 5,
+          "arrival_s": 27180,
+          "departure_s": 27180
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 6,
+          "arrival_s": 27300,
+          "departure_s": 27300
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 7,
+          "arrival_s": 27540,
+          "departure_s": 27600
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 8,
+          "arrival_s": 27780,
+          "departure_s": 27780
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 9,
+          "arrival_s": 27960,
+          "departure_s": 28020
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 28200,
+          "departure_s": 28200
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 11,
+          "arrival_s": 28560,
+          "departure_s": 29280
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.3470.j26",
+      "train_number": "17323",
+      "service": "S3",
+      "headsign": "Olten",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 9,
+          "arrival_s": 26340,
+          "departure_s": 27000
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 27360,
+          "departure_s": 27360
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 11,
+          "arrival_s": 27600,
+          "departure_s": 27600
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 12,
+          "arrival_s": 27780,
+          "departure_s": 27780
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 13,
+          "arrival_s": 28020,
+          "departure_s": 28020
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 14,
+          "arrival_s": 28200,
+          "departure_s": 28200
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 15,
+          "arrival_s": 28320,
+          "departure_s": 28320
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 16,
+          "arrival_s": 28500,
+          "departure_s": 28500
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 17,
+          "arrival_s": 28680,
+          "departure_s": 28680
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 18,
+          "arrival_s": 28920,
+          "departure_s": 28920
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 19,
+          "arrival_s": 29400,
+          "departure_s": 29400
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-37.1.TA.2163.j26",
+      "train_number": "2261",
+      "service": "IR37",
+      "headsign": "Zürich HB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 27780,
+          "departure_s": 27780
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 2,
+          "arrival_s": 28380,
+          "departure_s": 28380
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 3,
+          "arrival_s": 28800,
+          "departure_s": 28800
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 4,
+          "arrival_s": 29040,
+          "departure_s": 29040
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-33-A.1.TA.495.j26",
+      "train_number": "17525",
+      "service": "S33",
+      "headsign": "Sissach",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 27900,
+          "departure_s": 27900
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 2,
+          "arrival_s": 28260,
+          "departure_s": 28260
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 28500,
+          "departure_s": 28560
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 4,
+          "arrival_s": 28800,
+          "departure_s": 28800
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 5,
+          "arrival_s": 29040,
+          "departure_s": 29040
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 6,
+          "arrival_s": 29280,
+          "departure_s": 29280
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 7,
+          "arrival_s": 29520,
+          "departure_s": 29520
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.1093.j26",
+      "train_number": "17326",
+      "service": "S3",
+      "headsign": "Laufen",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 1,
+          "arrival_s": 28080,
+          "departure_s": 28080
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 2,
+          "arrival_s": 28500,
+          "departure_s": 28500
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 3,
+          "arrival_s": 28680,
+          "departure_s": 28680
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 4,
+          "arrival_s": 28920,
+          "departure_s": 28920
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 5,
+          "arrival_s": 29040,
+          "departure_s": 29040
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 6,
+          "arrival_s": 29160,
+          "departure_s": 29160
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 7,
+          "arrival_s": 29400,
+          "departure_s": 29400
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 8,
+          "arrival_s": 29580,
+          "departure_s": 29580
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 9,
+          "arrival_s": 29760,
+          "departure_s": 29820
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 30000,
+          "departure_s": 30000
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 11,
+          "arrival_s": 30360,
+          "departure_s": 31080
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-Y.1.TA.399.j26",
+      "train_number": "271",
+      "service": "ICE",
+      "headsign": "Brig",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 2,
+          "arrival_s": 28080,
+          "departure_s": 30600
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 3,
+          "arrival_s": 32100,
+          "departure_s": 32280
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.3196.j26",
+      "train_number": "17325",
+      "service": "S3",
+      "headsign": "Olten",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 9,
+          "arrival_s": 28140,
+          "departure_s": 28800
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 29160,
+          "departure_s": 29160
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 11,
+          "arrival_s": 29400,
+          "departure_s": 29400
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 12,
+          "arrival_s": 29580,
+          "departure_s": 29580
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 13,
+          "arrival_s": 29820,
+          "departure_s": 29820
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 14,
+          "arrival_s": 30000,
+          "departure_s": 30000
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 15,
+          "arrival_s": 30120,
+          "departure_s": 30120
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 16,
+          "arrival_s": 30300,
+          "departure_s": 30300
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 17,
+          "arrival_s": 30480,
+          "departure_s": 30480
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 18,
+          "arrival_s": 30720,
+          "departure_s": 30720
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 19,
+          "arrival_s": 31200,
+          "departure_s": 31200
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-37.1.TA.707.j26",
+      "train_number": "2256",
+      "service": "IR37",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 4,
+          "arrival_s": 28380,
+          "departure_s": 28380
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 5,
+          "arrival_s": 28620,
+          "departure_s": 28620
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 6,
+          "arrival_s": 29040,
+          "departure_s": 29100
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 7,
+          "arrival_s": 29760,
+          "departure_s": 29760
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-33-A.1.TA.76.j26",
+      "train_number": "17526",
+      "service": "S33",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 1,
+          "arrival_s": 28560,
+          "departure_s": 28560
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 2,
+          "arrival_s": 28740,
+          "departure_s": 28740
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 28980,
+          "departure_s": 29040
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 4,
+          "arrival_s": 29280,
+          "departure_s": 29280
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 5,
+          "arrival_s": 29700,
+          "departure_s": 29700
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-61-A.1.TA.724.j26",
+      "train_number": "10271",
+      "service": "IC61",
+      "headsign": "Interlaken West",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 28680,
+          "departure_s": 28680
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 2,
+          "arrival_s": 29280,
+          "departure_s": 29280
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 3,
+          "arrival_s": 30300,
+          "departure_s": 30540
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-Y.1.TA.31.j26",
+      "train_number": "74",
+      "service": "ICE",
+      "headsign": "Basel Bad Bf",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 6,
+          "arrival_s": 28800,
+          "departure_s": 29040
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 7,
+          "arrival_s": 30540,
+          "departure_s": 31560
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-1-B.1.TA.1476.j26",
+      "train_number": "17226",
+      "service": "S1",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 9,
+          "arrival_s": 28920,
+          "departure_s": 28920
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 29100,
+          "departure_s": 29100
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 11,
+          "arrival_s": 29520,
+          "departure_s": 29520
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-26-C.1.TA.1133.j26",
+      "train_number": "2315",
+      "service": "IR26",
+      "headsign": "Locarno",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 29040,
+          "departure_s": 29040
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 2,
+          "arrival_s": 30480,
+          "departure_s": 30600
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-27-A.1.TA.1376.j26",
+      "train_number": "2460",
+      "service": "IR27",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 4,
+          "arrival_s": 29400,
+          "departure_s": 29520
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 5,
+          "arrival_s": 30120,
+          "departure_s": 30120
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 6,
+          "arrival_s": 30360,
+          "departure_s": 30420
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 7,
+          "arrival_s": 30780,
+          "departure_s": 30840
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 8,
+          "arrival_s": 31440,
+          "departure_s": 31440
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-33-A.1.TA.385.j26",
+      "train_number": "17527",
+      "service": "S33",
+      "headsign": "Liestal",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 29700,
+          "departure_s": 29700
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 2,
+          "arrival_s": 30060,
+          "departure_s": 30060
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 30300,
+          "departure_s": 30360
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 4,
+          "arrival_s": 30600,
+          "departure_s": 30600
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 5,
+          "arrival_s": 30840,
+          "departure_s": 30840
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-27-A.1.TA.333.j26",
+      "train_number": "2463",
+      "service": "IR27",
+      "headsign": "Luzern",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 29760,
+          "departure_s": 29760
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 2,
+          "arrival_s": 30300,
+          "departure_s": 30360
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 3,
+          "arrival_s": 30780,
+          "departure_s": 30780
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 4,
+          "arrival_s": 31020,
+          "departure_s": 31020
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 5,
+          "arrival_s": 31740,
+          "departure_s": 31800
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.1656.j26",
+      "train_number": "17328",
+      "service": "S3",
+      "headsign": "Laufen",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 1,
+          "arrival_s": 29820,
+          "departure_s": 29820
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 2,
+          "arrival_s": 30240,
+          "departure_s": 30240
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 3,
+          "arrival_s": 30420,
+          "departure_s": 30420
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 4,
+          "arrival_s": 30660,
+          "departure_s": 30660
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 5,
+          "arrival_s": 30780,
+          "departure_s": 30780
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 6,
+          "arrival_s": 30900,
+          "departure_s": 30900
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 7,
+          "arrival_s": 31140,
+          "departure_s": 31200
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 8,
+          "arrival_s": 31380,
+          "departure_s": 31380
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 9,
+          "arrival_s": 31560,
+          "departure_s": 31620
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 31800,
+          "departure_s": 31800
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 11,
+          "arrival_s": 32160,
+          "departure_s": 32880
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-33-A.1.TA.260.j26",
+      "train_number": "17528",
+      "service": "S33",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 1,
+          "arrival_s": 29880,
+          "departure_s": 29880
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 2,
+          "arrival_s": 30000,
+          "departure_s": 30000
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 3,
+          "arrival_s": 30300,
+          "departure_s": 30360
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 4,
+          "arrival_s": 30540,
+          "departure_s": 30540
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 5,
+          "arrival_s": 30780,
+          "departure_s": 30840
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 6,
+          "arrival_s": 31080,
+          "departure_s": 31080
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 7,
+          "arrival_s": 31500,
+          "departure_s": 31500
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-1-B.1.TA.755.j26",
+      "train_number": "17129",
+      "service": "S1",
+      "headsign": "Frick",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 29940,
+          "departure_s": 29940
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 2,
+          "arrival_s": 30240,
+          "departure_s": 30240
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 30480,
+          "departure_s": 30480
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.3189.j26",
+      "train_number": "17327",
+      "service": "S3",
+      "headsign": "Olten",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 9,
+          "arrival_s": 29940,
+          "departure_s": 30600
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 30960,
+          "departure_s": 30960
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 11,
+          "arrival_s": 31200,
+          "departure_s": 31200
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 12,
+          "arrival_s": 31380,
+          "departure_s": 31380
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 13,
+          "arrival_s": 31620,
+          "departure_s": 31620
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 14,
+          "arrival_s": 31800,
+          "departure_s": 31800
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 15,
+          "arrival_s": 31920,
+          "departure_s": 31920
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 16,
+          "arrival_s": 32100,
+          "departure_s": 32100
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 17,
+          "arrival_s": 32280,
+          "departure_s": 32280
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 18,
+          "arrival_s": 32520,
+          "departure_s": 32520
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 19,
+          "arrival_s": 33000,
+          "departure_s": 33000
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-21-D.1.TA.503.j26",
+      "train_number": "664",
+      "service": "IC21",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 9,
+          "arrival_s": 30480,
+          "departure_s": 30600
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 10,
+          "arrival_s": 32100,
+          "departure_s": 32100
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-61-A.1.TA.1924.j26",
+      "train_number": "10960",
+      "service": "IC61",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 6,
+          "arrival_s": 30600,
+          "departure_s": 30780
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 7,
+          "arrival_s": 31740,
+          "departure_s": 31740
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 8,
+          "arrival_s": 32400,
+          "departure_s": 32400
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-1-B.1.TA.1821.j26",
+      "train_number": "17128",
+      "service": "S1",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 10,
+          "arrival_s": 30720,
+          "departure_s": 30720
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 11,
+          "arrival_s": 30900,
+          "departure_s": 30900
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 12,
+          "arrival_s": 31320,
+          "departure_s": 31320
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-37.1.TA.1935.j26",
+      "train_number": "2263",
+      "service": "IR37",
+      "headsign": "Zürich HB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 31380,
+          "departure_s": 31380
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 2,
+          "arrival_s": 31980,
+          "departure_s": 31980
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 3,
+          "arrival_s": 32400,
+          "departure_s": 32400
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 4,
+          "arrival_s": 32640,
+          "departure_s": 32640
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-33-A.1.TA.342.j26",
+      "train_number": "17529",
+      "service": "S33",
+      "headsign": "Liestal",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 31500,
+          "departure_s": 31500
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 2,
+          "arrival_s": 31860,
+          "departure_s": 31860
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 32100,
+          "departure_s": 32160
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 4,
+          "arrival_s": 32400,
+          "departure_s": 32400
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 5,
+          "arrival_s": 32640,
+          "departure_s": 32640
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.1081.j26",
+      "train_number": "17330",
+      "service": "S3",
+      "headsign": "Laufen",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 1,
+          "arrival_s": 31680,
+          "departure_s": 31680
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 2,
+          "arrival_s": 32100,
+          "departure_s": 32100
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 3,
+          "arrival_s": 32280,
+          "departure_s": 32280
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 4,
+          "arrival_s": 32520,
+          "departure_s": 32520
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 5,
+          "arrival_s": 32640,
+          "departure_s": 32640
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 6,
+          "arrival_s": 32760,
+          "departure_s": 32760
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 7,
+          "arrival_s": 33000,
+          "departure_s": 33000
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 8,
+          "arrival_s": 33180,
+          "departure_s": 33180
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 9,
+          "arrival_s": 33360,
+          "departure_s": 33420
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 33600,
+          "departure_s": 33600
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 11,
+          "arrival_s": 33960,
+          "departure_s": 34680
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-1-B.1.TA.368.j26",
+      "train_number": "17231",
+      "service": "S1",
+      "headsign": "Laufenburg",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 31740,
+          "departure_s": 31740
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 2,
+          "arrival_s": 32040,
+          "departure_s": 32040
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 32280,
+          "departure_s": 32280
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.3192.j26",
+      "train_number": "17329",
+      "service": "S3",
+      "headsign": "Olten",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 9,
+          "arrival_s": 31740,
+          "departure_s": 32400
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 32760,
+          "departure_s": 32760
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 11,
+          "arrival_s": 33000,
+          "departure_s": 33000
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 12,
+          "arrival_s": 33180,
+          "departure_s": 33180
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 13,
+          "arrival_s": 33420,
+          "departure_s": 33420
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 14,
+          "arrival_s": 33600,
+          "departure_s": 33600
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 15,
+          "arrival_s": 33720,
+          "departure_s": 33720
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 16,
+          "arrival_s": 33900,
+          "departure_s": 33900
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 17,
+          "arrival_s": 34080,
+          "departure_s": 34080
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 18,
+          "arrival_s": 34320,
+          "departure_s": 34320
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 19,
+          "arrival_s": 34800,
+          "departure_s": 34800
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-37.1.TA.645.j26",
+      "train_number": "2258",
+      "service": "IR37",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 4,
+          "arrival_s": 31980,
+          "departure_s": 31980
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 5,
+          "arrival_s": 32220,
+          "departure_s": 32220
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 6,
+          "arrival_s": 32640,
+          "departure_s": 32700
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 7,
+          "arrival_s": 33360,
+          "departure_s": 33360
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-33-A.1.TA.70.j26",
+      "train_number": "17530",
+      "service": "S33",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 1,
+          "arrival_s": 32160,
+          "departure_s": 32160
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 2,
+          "arrival_s": 32340,
+          "departure_s": 32340
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 32580,
+          "departure_s": 32640
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 4,
+          "arrival_s": 32880,
+          "departure_s": 32880
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 5,
+          "arrival_s": 33300,
+          "departure_s": 33300
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-61-A.1.TA.487.j26",
+      "train_number": "10963",
+      "service": "IC61",
+      "headsign": "Interlaken West",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 32280,
+          "departure_s": 32280
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 2,
+          "arrival_s": 32880,
+          "departure_s": 32880
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 3,
+          "arrival_s": 33900,
+          "departure_s": 34140
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>
+(() => {
+const data = JSON.parse(document.querySelector('#data').textContent);
+const staticChart = document.querySelector('#chart');
+const chart = staticChart.cloneNode(false);
+const details = document.querySelector('#details');
+const defaultDetails = details.innerHTML;
+const {start_s: start, end_s: end} = data.window;
+const left = 78, right = 1250, top = 120, bottom = 646;
+const points = new Map(data.points.map(point => [point.bpuic, point]));
+const distance = Math.max(...data.points.map(point => point.distance_m));
+const x = meters => left + meters / distance * (right - left);
+const y = seconds => top + (seconds - start) / (end - start) * (bottom - top);
+const time = seconds => [Math.floor(seconds / 3600), Math.floor(seconds / 60) % 60]
+  .map(part => String(part).padStart(2, '0')).join(':');
+const day = data.service_date.split('-').reverse().join('.');
+document.querySelector('#subtitle').textContent =
+  day + ' · ' + time(start) + '–' + time(end) + ' Uhr · ' +
+  (distance / 1000).toLocaleString('de-CH', {maximumFractionDigits: 2}) + ' km';
+
+function svg(tag, attrs, parent = chart, label) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
+  if (label !== undefined) node.textContent = label;
+  parent.append(node);
+  return node;
+}
+
+const defs = svg('defs', {});
+const clip = svg('clipPath', {id: 'plot'}, defs);
+svg('rect', {x: left - 8, y: top, width: right - left + 16, height: bottom - top}, clip);
+svg('rect', {x: left, y: top, width: right - left, height: bottom - top, fill: '#111d2b'});
+svg('text', {x: 14, y: 23}, chart, 'DISTANZ');
+for (let t = start; t <= end; t += 300) {
+  const major = (t - start) % 600 === 0;
+  svg('line', {x1:left, x2:right, y1:y(t), y2:y(t), stroke:major ? '#3c5168' : '#25364a'});
+  if (major) svg('text', {x:left - 12, y:y(t)+4, 'text-anchor':'end'}, chart, time(t));
+}
+for (const point of data.points) {
+  const px = x(point.distance_m);
+  const named = point.name !== point.bpuic;
+  svg('line', {x1:px,x2:px,y1:104,y2:bottom,stroke:named ? '#385069' : '#24364a',
+    'stroke-dasharray':named ? 'none' : '3 5'});
+  const marker = svg('circle', {cx:px,cy:105,r:named ? 3.4 : 2.5,fill:named ? '#b6d4ef' : '#7289a2'});
+  svg('title', {}, marker, point.name + ' · km ' + point.line_km);
+  if (named) svg('text', {class:'station',x:px,y:94,transform:'rotate(-49 '+px+' 94)'}, chart, point.name);
+}
+svg('text', {x:left,y:bottom+25}, chart, '0 km');
+svg('text', {x:right,y:bottom+25,'text-anchor':'end'}, chart, (distance/1000).toFixed(2)+' km');
+
+const plot = svg('g', {'clip-path':'url(#plot)'});
+const rendered = [];
+let selected = null;
+let hovered = null;
+
+function highlight() {
+  const current = hovered || selected;
+  for (const item of rendered) {
+    item.node.classList.toggle('active', item === current);
+    item.node.classList.toggle('dim', !!current && item !== current);
+  }
+  if (!current) {
+    details.innerHTML = defaultDetails;
+    return;
+  }
+  const {train, label} = current;
+  const first = train.events[0], last = train.events.at(-1);
+  const title = document.createElement('strong');
+  title.textContent = label + (train.headsign ? ' · ' + train.headsign : '');
+  const summary = document.createElement('p');
+  summary.textContent = points.get(first.bpuic).name + ' ' + time(first.departure_s) +
+    ' → ' + points.get(last.bpuic).name + ' ' + time(last.arrival_s) + ' · ' +
+    train.events.length + ' veröffentlichte Halte im Streckenabschnitt';
+  details.replaceChildren(title, summary);
+}
+
+function labelPosition(coords) {
+  let best = null;
+  for (let i = 1; i < coords.length; i++) {
+    const [x0, y0] = coords[i - 1], [x1, y1] = coords[i];
+    if (x0 === x1 || y1 < top || y0 > bottom) continue;
+    const dy = y1 - y0;
+    const lo = dy ? Math.max(0, (top + 8 - y0) / dy) : 0;
+    const hi = dy ? Math.min(1, (bottom - 5 - y0) / dy) : 1;
+    if (lo >= hi) continue;
+    const span = Math.abs(x1 - x0) * (hi - lo);
+    const mid = (lo + hi) / 2;
+    if (!best || span > best.span) best = {
+      span, x:x0 + (x1 - x0) * mid, y:y0 + dy * mid,
+      angle:Math.atan2(dy * Math.sign(x1 - x0), Math.abs(x1 - x0)) * 180 / Math.PI
+    };
+  }
+  return best;
+}
+
+for (const train of data.trains) {
+  const events = train.events;
+  const dir = points.get(events.at(-1).bpuic).distance_m > points.get(events[0].bpuic).distance_m ? 'east' : 'west';
+  const label = [train.service, train.train_number].filter(Boolean).join(' ') || train.trip_id;
+  const node = svg('g', {class:'train '+dir, tabindex:0, role:'button','aria-label':label,'aria-pressed':'false'}, plot);
+  const coords = events.flatMap(event => {
+    const px = x(points.get(event.bpuic).distance_m);
+    return [[px,y(event.arrival_s)],[px,y(event.departure_s)]];
+  });
+  const path = coords.map(([px,py]) => px+','+py).join(' ');
+  svg('polyline',{points:path,fill:'none',stroke:'transparent','stroke-width':13},node);
+  svg('polyline',{class:'path',points:path,fill:'none',stroke:'currentColor','pointer-events':'none'},node);
+  for (const event of events) svg('circle',{class:'stop',cx:x(points.get(event.bpuic).distance_m),
+    cy:y(event.arrival_s),r:2.5,fill:'currentColor','pointer-events':'none'},node);
+  const pos = labelPosition(coords);
+  if (pos) svg('text',{x:pos.x,y:pos.y-4,'text-anchor':'middle',
+    transform:'rotate('+pos.angle+' '+pos.x+' '+pos.y+')'},node,train.train_number || label);
+  const item = {node,train,label,dir};
+  rendered.push(item);
+  function pin() {
+    selected = selected === item ? null : item;
+    for (const entry of rendered) entry.node.setAttribute('aria-pressed', String(entry === selected));
+    highlight();
+  }
+  node.addEventListener('pointerenter',()=>{hovered=item;highlight();});
+  node.addEventListener('pointerleave',()=>{hovered=null;highlight();});
+  node.addEventListener('focus',()=>{hovered=item;highlight();});
+  node.addEventListener('blur',()=>{hovered=null;highlight();});
+  node.addEventListener('click',pin);
+  node.addEventListener('keydown',event=>{
+    if (event.key === 'Enter' || event.key === ' ') {event.preventDefault();pin();}
+  });
+}
+
+const buttons = [...document.querySelectorAll('[data-dir]')];
+function filter(dir) {
+  selected = hovered = null;
+  for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.dir === dir));
+  let visible = 0;
+  for (const item of rendered) {
+    const show = dir === 'all' || item.dir === dir;
+    item.node.toggleAttribute('hidden', !show);
+    item.node.setAttribute('tabindex', show ? '0' : '-1');
+    item.node.setAttribute('aria-pressed', 'false');
+    if (show) visible++;
+  }
+  document.querySelector('#count').textContent = visible + ' ZUGLINIEN · ' + data.points.length + ' BETRIEBSPUNKTE';
+  highlight();
+}
+for (const button of buttons) button.addEventListener('click',()=>filter(button.dataset.dir));
+filter('all');
+staticChart.replaceWith(chart);
+})();
+</script>
+</body>
+</html>

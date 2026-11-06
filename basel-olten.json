@@ -1,0 +1,1516 @@
+{
+  "corridor": "basel-olten",
+  "service_date": "2026-11-05",
+  "timezone": "Europe/Zurich",
+  "window": {
+    "start_s": 28800,
+    "end_s": 32400
+  },
+  "gtfs_file": "gtfs.zip",
+  "points": [
+    {
+      "bpuic": "8500010",
+      "name": "Basel SBB",
+      "sloid": "ch:1:sloid:10",
+      "line_km": 0.0,
+      "distance_m": 0
+    },
+    {
+      "bpuic": "8515387",
+      "name": "8515387",
+      "sloid": "ch:1:sloid:15387",
+      "line_km": 0.531,
+      "distance_m": 531
+    },
+    {
+      "bpuic": "8515386",
+      "name": "8515386",
+      "sloid": "ch:1:sloid:15386",
+      "line_km": 1.13641,
+      "distance_m": 1136
+    },
+    {
+      "bpuic": "8515400",
+      "name": "8515400",
+      "sloid": "ch:1:sloid:15400",
+      "line_km": 1.518,
+      "distance_m": 1518
+    },
+    {
+      "bpuic": "8500020",
+      "name": "Muttenz",
+      "sloid": "ch:1:sloid:20",
+      "line_km": 4.83872,
+      "distance_m": 4839
+    },
+    {
+      "bpuic": "8515984",
+      "name": "8515984",
+      "sloid": "ch:1:sloid:15984",
+      "line_km": 5.58634,
+      "distance_m": 5586
+    },
+    {
+      "bpuic": "8515422",
+      "name": "8515422",
+      "sloid": "ch:1:sloid:15422",
+      "line_km": 6.86115,
+      "distance_m": 6861
+    },
+    {
+      "bpuic": "8515421",
+      "name": "8515421",
+      "sloid": "ch:1:sloid:15421",
+      "line_km": 7.45,
+      "distance_m": 7450
+    },
+    {
+      "bpuic": "8500021",
+      "name": "Pratteln",
+      "sloid": "ch:1:sloid:21",
+      "line_km": 8.33813,
+      "distance_m": 8338
+    },
+    {
+      "bpuic": "8515420",
+      "name": "8515420",
+      "sloid": "ch:1:sloid:15420",
+      "line_km": 8.7,
+      "distance_m": 8700
+    },
+    {
+      "bpuic": "8500022",
+      "name": "Frenkendorf-Füllinsdorf",
+      "sloid": "ch:1:sloid:22",
+      "line_km": 12.19992,
+      "distance_m": 12200
+    },
+    {
+      "bpuic": "8515272",
+      "name": "8515272",
+      "sloid": "ch:1:sloid:15272",
+      "line_km": 13.83314,
+      "distance_m": 13833
+    },
+    {
+      "bpuic": "8500023",
+      "name": "Liestal",
+      "sloid": "ch:1:sloid:23",
+      "line_km": 14.376,
+      "distance_m": 14376
+    },
+    {
+      "bpuic": "8500024",
+      "name": "Lausen",
+      "sloid": "ch:1:sloid:24",
+      "line_km": 17.04112,
+      "distance_m": 17041
+    },
+    {
+      "bpuic": "8500025",
+      "name": "Itingen",
+      "sloid": "ch:1:sloid:25",
+      "line_km": 19.151,
+      "distance_m": 19151
+    },
+    {
+      "bpuic": "8500026",
+      "name": "Sissach",
+      "sloid": "ch:1:sloid:26",
+      "line_km": 21.105,
+      "distance_m": 21105
+    },
+    {
+      "bpuic": "8500027",
+      "name": "Gelterkinden",
+      "sloid": "ch:1:sloid:27",
+      "line_km": 24.05343,
+      "distance_m": 24053
+    },
+    {
+      "bpuic": "8500028",
+      "name": "Tecknau",
+      "sloid": "ch:1:sloid:28",
+      "line_km": 28.16,
+      "distance_m": 28160
+    },
+    {
+      "bpuic": "8500029",
+      "name": "8500029",
+      "sloid": "ch:1:sloid:29",
+      "line_km": 31.424,
+      "distance_m": 31424
+    },
+    {
+      "bpuic": "8500247",
+      "name": "8500247",
+      "sloid": "ch:1:sloid:247",
+      "line_km": 34.035,
+      "distance_m": 34035
+    },
+    {
+      "bpuic": "8500241",
+      "name": "8500241",
+      "sloid": "ch:1:sloid:241",
+      "line_km": 36.614,
+      "distance_m": 36614
+    },
+    {
+      "bpuic": "8500243",
+      "name": "8500243",
+      "sloid": "ch:1:sloid:243",
+      "line_km": 37.44,
+      "distance_m": 37440
+    },
+    {
+      "bpuic": "8500218",
+      "name": "Olten",
+      "sloid": "ch:1:sloid:218",
+      "line_km": 39.29245,
+      "distance_m": 39292
+    }
+  ],
+  "trains": [
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.1140.j26",
+      "train_number": "17324",
+      "service": "S3",
+      "headsign": "Laufen",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 1,
+          "arrival_s": 26220,
+          "departure_s": 26220
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 2,
+          "arrival_s": 26640,
+          "departure_s": 26640
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 3,
+          "arrival_s": 26820,
+          "departure_s": 26820
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 4,
+          "arrival_s": 27060,
+          "departure_s": 27060
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 5,
+          "arrival_s": 27180,
+          "departure_s": 27180
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 6,
+          "arrival_s": 27300,
+          "departure_s": 27300
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 7,
+          "arrival_s": 27540,
+          "departure_s": 27600
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 8,
+          "arrival_s": 27780,
+          "departure_s": 27780
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 9,
+          "arrival_s": 27960,
+          "departure_s": 28020
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 28200,
+          "departure_s": 28200
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 11,
+          "arrival_s": 28560,
+          "departure_s": 29280
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.3470.j26",
+      "train_number": "17323",
+      "service": "S3",
+      "headsign": "Olten",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 9,
+          "arrival_s": 26340,
+          "departure_s": 27000
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 27360,
+          "departure_s": 27360
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 11,
+          "arrival_s": 27600,
+          "departure_s": 27600
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 12,
+          "arrival_s": 27780,
+          "departure_s": 27780
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 13,
+          "arrival_s": 28020,
+          "departure_s": 28020
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 14,
+          "arrival_s": 28200,
+          "departure_s": 28200
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 15,
+          "arrival_s": 28320,
+          "departure_s": 28320
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 16,
+          "arrival_s": 28500,
+          "departure_s": 28500
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 17,
+          "arrival_s": 28680,
+          "departure_s": 28680
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 18,
+          "arrival_s": 28920,
+          "departure_s": 28920
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 19,
+          "arrival_s": 29400,
+          "departure_s": 29400
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-37.1.TA.2163.j26",
+      "train_number": "2261",
+      "service": "IR37",
+      "headsign": "Zürich HB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 27780,
+          "departure_s": 27780
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 2,
+          "arrival_s": 28380,
+          "departure_s": 28380
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 3,
+          "arrival_s": 28800,
+          "departure_s": 28800
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 4,
+          "arrival_s": 29040,
+          "departure_s": 29040
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-33-A.1.TA.495.j26",
+      "train_number": "17525",
+      "service": "S33",
+      "headsign": "Sissach",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 27900,
+          "departure_s": 27900
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 2,
+          "arrival_s": 28260,
+          "departure_s": 28260
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 28500,
+          "departure_s": 28560
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 4,
+          "arrival_s": 28800,
+          "departure_s": 28800
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 5,
+          "arrival_s": 29040,
+          "departure_s": 29040
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 6,
+          "arrival_s": 29280,
+          "departure_s": 29280
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 7,
+          "arrival_s": 29520,
+          "departure_s": 29520
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.1093.j26",
+      "train_number": "17326",
+      "service": "S3",
+      "headsign": "Laufen",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 1,
+          "arrival_s": 28080,
+          "departure_s": 28080
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 2,
+          "arrival_s": 28500,
+          "departure_s": 28500
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 3,
+          "arrival_s": 28680,
+          "departure_s": 28680
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 4,
+          "arrival_s": 28920,
+          "departure_s": 28920
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 5,
+          "arrival_s": 29040,
+          "departure_s": 29040
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 6,
+          "arrival_s": 29160,
+          "departure_s": 29160
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 7,
+          "arrival_s": 29400,
+          "departure_s": 29400
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 8,
+          "arrival_s": 29580,
+          "departure_s": 29580
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 9,
+          "arrival_s": 29760,
+          "departure_s": 29820
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 30000,
+          "departure_s": 30000
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 11,
+          "arrival_s": 30360,
+          "departure_s": 31080
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-Y.1.TA.399.j26",
+      "train_number": "271",
+      "service": "ICE",
+      "headsign": "Brig",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 2,
+          "arrival_s": 28080,
+          "departure_s": 30600
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 3,
+          "arrival_s": 32100,
+          "departure_s": 32280
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.3196.j26",
+      "train_number": "17325",
+      "service": "S3",
+      "headsign": "Olten",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 9,
+          "arrival_s": 28140,
+          "departure_s": 28800
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 29160,
+          "departure_s": 29160
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 11,
+          "arrival_s": 29400,
+          "departure_s": 29400
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 12,
+          "arrival_s": 29580,
+          "departure_s": 29580
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 13,
+          "arrival_s": 29820,
+          "departure_s": 29820
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 14,
+          "arrival_s": 30000,
+          "departure_s": 30000
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 15,
+          "arrival_s": 30120,
+          "departure_s": 30120
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 16,
+          "arrival_s": 30300,
+          "departure_s": 30300
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 17,
+          "arrival_s": 30480,
+          "departure_s": 30480
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 18,
+          "arrival_s": 30720,
+          "departure_s": 30720
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 19,
+          "arrival_s": 31200,
+          "departure_s": 31200
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-37.1.TA.707.j26",
+      "train_number": "2256",
+      "service": "IR37",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 4,
+          "arrival_s": 28380,
+          "departure_s": 28380
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 5,
+          "arrival_s": 28620,
+          "departure_s": 28620
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 6,
+          "arrival_s": 29040,
+          "departure_s": 29100
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 7,
+          "arrival_s": 29760,
+          "departure_s": 29760
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-33-A.1.TA.76.j26",
+      "train_number": "17526",
+      "service": "S33",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 1,
+          "arrival_s": 28560,
+          "departure_s": 28560
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 2,
+          "arrival_s": 28740,
+          "departure_s": 28740
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 28980,
+          "departure_s": 29040
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 4,
+          "arrival_s": 29280,
+          "departure_s": 29280
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 5,
+          "arrival_s": 29700,
+          "departure_s": 29700
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-61-A.1.TA.724.j26",
+      "train_number": "10271",
+      "service": "IC61",
+      "headsign": "Interlaken West",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 28680,
+          "departure_s": 28680
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 2,
+          "arrival_s": 29280,
+          "departure_s": 29280
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 3,
+          "arrival_s": 30300,
+          "departure_s": 30540
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-Y.1.TA.31.j26",
+      "train_number": "74",
+      "service": "ICE",
+      "headsign": "Basel Bad Bf",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 6,
+          "arrival_s": 28800,
+          "departure_s": 29040
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 7,
+          "arrival_s": 30540,
+          "departure_s": 31560
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-1-B.1.TA.1476.j26",
+      "train_number": "17226",
+      "service": "S1",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 9,
+          "arrival_s": 28920,
+          "departure_s": 28920
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 29100,
+          "departure_s": 29100
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 11,
+          "arrival_s": 29520,
+          "departure_s": 29520
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-26-C.1.TA.1133.j26",
+      "train_number": "2315",
+      "service": "IR26",
+      "headsign": "Locarno",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 29040,
+          "departure_s": 29040
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 2,
+          "arrival_s": 30480,
+          "departure_s": 30600
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-27-A.1.TA.1376.j26",
+      "train_number": "2460",
+      "service": "IR27",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 4,
+          "arrival_s": 29400,
+          "departure_s": 29520
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 5,
+          "arrival_s": 30120,
+          "departure_s": 30120
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 6,
+          "arrival_s": 30360,
+          "departure_s": 30420
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 7,
+          "arrival_s": 30780,
+          "departure_s": 30840
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 8,
+          "arrival_s": 31440,
+          "departure_s": 31440
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-33-A.1.TA.385.j26",
+      "train_number": "17527",
+      "service": "S33",
+      "headsign": "Liestal",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 29700,
+          "departure_s": 29700
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 2,
+          "arrival_s": 30060,
+          "departure_s": 30060
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 30300,
+          "departure_s": 30360
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 4,
+          "arrival_s": 30600,
+          "departure_s": 30600
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 5,
+          "arrival_s": 30840,
+          "departure_s": 30840
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-27-A.1.TA.333.j26",
+      "train_number": "2463",
+      "service": "IR27",
+      "headsign": "Luzern",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 29760,
+          "departure_s": 29760
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 2,
+          "arrival_s": 30300,
+          "departure_s": 30360
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 3,
+          "arrival_s": 30780,
+          "departure_s": 30780
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 4,
+          "arrival_s": 31020,
+          "departure_s": 31020
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 5,
+          "arrival_s": 31740,
+          "departure_s": 31800
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.1656.j26",
+      "train_number": "17328",
+      "service": "S3",
+      "headsign": "Laufen",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 1,
+          "arrival_s": 29820,
+          "departure_s": 29820
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 2,
+          "arrival_s": 30240,
+          "departure_s": 30240
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 3,
+          "arrival_s": 30420,
+          "departure_s": 30420
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 4,
+          "arrival_s": 30660,
+          "departure_s": 30660
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 5,
+          "arrival_s": 30780,
+          "departure_s": 30780
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 6,
+          "arrival_s": 30900,
+          "departure_s": 30900
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 7,
+          "arrival_s": 31140,
+          "departure_s": 31200
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 8,
+          "arrival_s": 31380,
+          "departure_s": 31380
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 9,
+          "arrival_s": 31560,
+          "departure_s": 31620
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 31800,
+          "departure_s": 31800
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 11,
+          "arrival_s": 32160,
+          "departure_s": 32880
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-33-A.1.TA.260.j26",
+      "train_number": "17528",
+      "service": "S33",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 1,
+          "arrival_s": 29880,
+          "departure_s": 29880
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 2,
+          "arrival_s": 30000,
+          "departure_s": 30000
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 3,
+          "arrival_s": 30300,
+          "departure_s": 30360
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 4,
+          "arrival_s": 30540,
+          "departure_s": 30540
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 5,
+          "arrival_s": 30780,
+          "departure_s": 30840
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 6,
+          "arrival_s": 31080,
+          "departure_s": 31080
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 7,
+          "arrival_s": 31500,
+          "departure_s": 31500
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-1-B.1.TA.755.j26",
+      "train_number": "17129",
+      "service": "S1",
+      "headsign": "Frick",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 29940,
+          "departure_s": 29940
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 2,
+          "arrival_s": 30240,
+          "departure_s": 30240
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 30480,
+          "departure_s": 30480
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.3189.j26",
+      "train_number": "17327",
+      "service": "S3",
+      "headsign": "Olten",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 9,
+          "arrival_s": 29940,
+          "departure_s": 30600
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 30960,
+          "departure_s": 30960
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 11,
+          "arrival_s": 31200,
+          "departure_s": 31200
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 12,
+          "arrival_s": 31380,
+          "departure_s": 31380
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 13,
+          "arrival_s": 31620,
+          "departure_s": 31620
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 14,
+          "arrival_s": 31800,
+          "departure_s": 31800
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 15,
+          "arrival_s": 31920,
+          "departure_s": 31920
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 16,
+          "arrival_s": 32100,
+          "departure_s": 32100
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 17,
+          "arrival_s": 32280,
+          "departure_s": 32280
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 18,
+          "arrival_s": 32520,
+          "departure_s": 32520
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 19,
+          "arrival_s": 33000,
+          "departure_s": 33000
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-21-D.1.TA.503.j26",
+      "train_number": "664",
+      "service": "IC21",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 9,
+          "arrival_s": 30480,
+          "departure_s": 30600
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 10,
+          "arrival_s": 32100,
+          "departure_s": 32100
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-61-A.1.TA.1924.j26",
+      "train_number": "10960",
+      "service": "IC61",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 6,
+          "arrival_s": 30600,
+          "departure_s": 30780
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 7,
+          "arrival_s": 31740,
+          "departure_s": 31740
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 8,
+          "arrival_s": 32400,
+          "departure_s": 32400
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-1-B.1.TA.1821.j26",
+      "train_number": "17128",
+      "service": "S1",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 10,
+          "arrival_s": 30720,
+          "departure_s": 30720
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 11,
+          "arrival_s": 30900,
+          "departure_s": 30900
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 12,
+          "arrival_s": 31320,
+          "departure_s": 31320
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-37.1.TA.1935.j26",
+      "train_number": "2263",
+      "service": "IR37",
+      "headsign": "Zürich HB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 31380,
+          "departure_s": 31380
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 2,
+          "arrival_s": 31980,
+          "departure_s": 31980
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 3,
+          "arrival_s": 32400,
+          "departure_s": 32400
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 4,
+          "arrival_s": 32640,
+          "departure_s": 32640
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-33-A.1.TA.342.j26",
+      "train_number": "17529",
+      "service": "S33",
+      "headsign": "Liestal",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 31500,
+          "departure_s": 31500
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 2,
+          "arrival_s": 31860,
+          "departure_s": 31860
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 32100,
+          "departure_s": 32160
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 4,
+          "arrival_s": 32400,
+          "departure_s": 32400
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 5,
+          "arrival_s": 32640,
+          "departure_s": 32640
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.1081.j26",
+      "train_number": "17330",
+      "service": "S3",
+      "headsign": "Laufen",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 1,
+          "arrival_s": 31680,
+          "departure_s": 31680
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 2,
+          "arrival_s": 32100,
+          "departure_s": 32100
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 3,
+          "arrival_s": 32280,
+          "departure_s": 32280
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 4,
+          "arrival_s": 32520,
+          "departure_s": 32520
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 5,
+          "arrival_s": 32640,
+          "departure_s": 32640
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 6,
+          "arrival_s": 32760,
+          "departure_s": 32760
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 7,
+          "arrival_s": 33000,
+          "departure_s": 33000
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 8,
+          "arrival_s": 33180,
+          "departure_s": 33180
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 9,
+          "arrival_s": 33360,
+          "departure_s": 33420
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 33600,
+          "departure_s": 33600
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 11,
+          "arrival_s": 33960,
+          "departure_s": 34680
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-1-B.1.TA.368.j26",
+      "train_number": "17231",
+      "service": "S1",
+      "headsign": "Laufenburg",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 31740,
+          "departure_s": 31740
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 2,
+          "arrival_s": 32040,
+          "departure_s": 32040
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 32280,
+          "departure_s": 32280
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-3-B.1.TA.3192.j26",
+      "train_number": "17329",
+      "service": "S3",
+      "headsign": "Olten",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 9,
+          "arrival_s": 31740,
+          "departure_s": 32400
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 10,
+          "arrival_s": 32760,
+          "departure_s": 32760
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 11,
+          "arrival_s": 33000,
+          "departure_s": 33000
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 12,
+          "arrival_s": 33180,
+          "departure_s": 33180
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 13,
+          "arrival_s": 33420,
+          "departure_s": 33420
+        },
+        {
+          "bpuic": "8500024",
+          "stop_sequence": 14,
+          "arrival_s": 33600,
+          "departure_s": 33600
+        },
+        {
+          "bpuic": "8500025",
+          "stop_sequence": 15,
+          "arrival_s": 33720,
+          "departure_s": 33720
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 16,
+          "arrival_s": 33900,
+          "departure_s": 33900
+        },
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 17,
+          "arrival_s": 34080,
+          "departure_s": 34080
+        },
+        {
+          "bpuic": "8500028",
+          "stop_sequence": 18,
+          "arrival_s": 34320,
+          "departure_s": 34320
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 19,
+          "arrival_s": 34800,
+          "departure_s": 34800
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-37.1.TA.645.j26",
+      "train_number": "2258",
+      "service": "IR37",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500027",
+          "stop_sequence": 4,
+          "arrival_s": 31980,
+          "departure_s": 31980
+        },
+        {
+          "bpuic": "8500026",
+          "stop_sequence": 5,
+          "arrival_s": 32220,
+          "departure_s": 32220
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 6,
+          "arrival_s": 32640,
+          "departure_s": 32700
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 7,
+          "arrival_s": 33360,
+          "departure_s": 33360
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-33-A.1.TA.70.j26",
+      "train_number": "17530",
+      "service": "S33",
+      "headsign": "Basel SBB",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 1,
+          "arrival_s": 32160,
+          "departure_s": 32160
+        },
+        {
+          "bpuic": "8500022",
+          "stop_sequence": 2,
+          "arrival_s": 32340,
+          "departure_s": 32340
+        },
+        {
+          "bpuic": "8500021",
+          "stop_sequence": 3,
+          "arrival_s": 32580,
+          "departure_s": 32640
+        },
+        {
+          "bpuic": "8500020",
+          "stop_sequence": 4,
+          "arrival_s": 32880,
+          "departure_s": 32880
+        },
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 5,
+          "arrival_s": 33300,
+          "departure_s": 33300
+        }
+      ]
+    },
+    {
+      "trip_id": ".ojp-91-61-A.1.TA.487.j26",
+      "train_number": "10963",
+      "service": "IC61",
+      "headsign": "Interlaken West",
+      "route_status": "candidate_unverified",
+      "events": [
+        {
+          "bpuic": "8500010",
+          "stop_sequence": 1,
+          "arrival_s": 32280,
+          "departure_s": 32280
+        },
+        {
+          "bpuic": "8500023",
+          "stop_sequence": 2,
+          "arrival_s": 32880,
+          "departure_s": 32880
+        },
+        {
+          "bpuic": "8500218",
+          "stop_sequence": 3,
+          "arrival_s": 33900,
+          "departure_s": 34140
+        }
+      ]
+    }
+  ]
+}
