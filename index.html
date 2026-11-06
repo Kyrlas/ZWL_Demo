@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZWL · Static timetable</title>
+<style>
+:root{color-scheme:dark;--bg:#0c121b;--panel:#121e2c;--border:#2c4056;--muted:#a3b7ce;--east:#ffba71;--west:#78dbef}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#eaf2ff;font:14px system-ui,sans-serif}main{max-width:1640px;margin:auto;padding:26px clamp(12px,3vw,42px)}
+h1{font-size:clamp(27px,4vw,45px);margin:5px 0 13px}p{margin:0;color:var(--muted)}.kicker{color:var(--west);font:700 12px monospace;letter-spacing:.14em}
+form,.panel{border:1px solid var(--border);background:var(--panel);border-radius:10px;overflow:hidden}
+form{display:flex;gap:12px;align-items:end;flex-wrap:wrap;padding:14px;margin-bottom:14px}label{display:grid;gap:5px;color:var(--muted);font-size:12px}
+select,input,button{background:#19293b;border:1px solid #405871;color:#eaf2ff;border-radius:5px;padding:8px;font:inherit}
+select{max-width:min(310px,80vw)}input.clock{width:75px}button{cursor:pointer}button:disabled{opacity:.55;cursor:default}button[aria-pressed=true],button[type=submit]{background:#304d6a}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:11px 14px;border-bottom:1px solid var(--border)}#status{font:12px monospace;color:var(--muted)}
+.scroll{overflow:auto}svg{display:block;min-width:950px;width:100%;background:#0e1723}svg text{font:12px monospace;fill:var(--muted)}
+svg .station{fill:#eaf2ff}.east{color:var(--east)}.west{color:var(--west)}.train{cursor:pointer;outline:none}.train[hidden]{display:none}.train.dim{opacity:.18}.train text{fill:currentColor;stroke:#0e1723;stroke-width:3px;paint-order:stroke;font-size:10px;pointer-events:none}.train.active .trace{stroke-width:3}.train .stop{opacity:0}.train.active .stop{opacity:1}
+#detail{padding:13px 14px;min-height:66px;border-top:1px solid var(--border)}footer{margin-top:12px;color:var(--muted);font-size:12px}
+</style>
+<main>
+<div class="kicker">ZEIT-WEG-LINIENBILD · STATIC GTFS</div>
+<h1 id="title">Rail timetable</h1>
+<form id="window">
+<label>Infrastructure line<select name="line" required></select></label>
+<label>From operating point<select name="first" required></select></label>
+<label>To operating point<select name="last" required></select></label>
+<label>Service date<input type="date" name="date" value="2026-11-05" required></label>
+<label>Start<input class="clock" name="start" value="08:00" required></label>
+<label>End<input class="clock" name="end" value="09:00" required></label>
+<button type="submit" disabled>Draw window</button>
+</form>
+<section class="panel">
+<div class="bar"><div id="directions">
+<button type="button" data-direction="0" aria-pressed="true">Both</button>
+<button type="button" data-direction="1" aria-pressed="false"><span class="east">↘</span> Toward end</button>
+<button type="button" data-direction="-1" aria-pressed="false"><span class="west">↙</span> Toward start</button>
+</div><span id="status" role="status">Loading lines…</span></div>
+<div class="scroll"><svg id="chart" viewBox="0 0 1300 690" aria-label="Distance across, time downward"></svg></div>
+<div id="detail" aria-live="polite">Hover or click a train to inspect it.</div>
+</section>
+<footer>Paths are timetable candidates. Lines between GTFS stop events are interpolated and route assignments can be ambiguous. Times follow the Swiss GTFS service-day clock, which can continue past 24:00.</footer>
+</main>
+<script src="/app.js" defer></script>
+</html>
